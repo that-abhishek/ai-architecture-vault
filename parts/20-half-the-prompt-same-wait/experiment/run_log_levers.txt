@@ -1,0 +1,51 @@
+# Oct 12 2026, claude-haiku-5-5 (case J: claude-sonnet-5-5), latency_levers.py.
+
+warm-up (cache write) | in 86325 | total 2.21s
+
+run 1 | A baseline, default thinking   | in   6879 | cache read      0 | out  2881 | words  584 | first word  8.58s | total 14.04s
+run 1 | D effort low                   | in   6886 | cache read      0 | out  1700 | words  469 | first word  4.97s | total  9.16s
+run 1 | E thinking off                 | in   6883 | cache read      0 | out   796 | words  428 | first word  0.90s | total  4.96s
+run 1 | F off + 40 words               | in   6893 | cache read      0 | out    94 | words   48 | first word  0.82s | total  1.50s
+run 1 | G off + JSON codes             | in   6954 | cache read      0 | out    17 | words    2 | first word  0.84s | total  1.02s
+run 1 | H 2 calls in a row             | in  13782 | cache read      0 | out   799 | words  446 | first word  0.92s | total  6.07s
+run 1 | I same 2 calls in parallel     | in  13785 | cache read      0 | out   897 | words  480 | first word  1.13s | total  4.80s
+run 1 | J bigger model, no up-front    | in   6879 | cache read      0 | out  1582 | words  819 | first word  0.90s | total 11.71s
+run 1 | K 45k prompt, off + 40 words   | in  43235 | cache read      0 | out    67 | words   36 | first word  0.96s | total  1.58s
+run 1 | L 90k prompt, off + 40 words   | in  86360 | cache read      0 | out   100 | words   54 | first word  2.66s | total  3.39s
+run 1 | M 90k CACHED, off + 40 words   | in  86325 | cache read  86256 | out   112 | words   58 | first word  1.01s | total  1.93s
+run 2 | A baseline, default thinking   | in   6883 | cache read      0 | out  1459 | words  443 | first word  3.82s | total  7.97s
+run 2 | D effort low                   | in   6881 | cache read      0 | out  1739 | words  485 | first word  5.56s | total  9.53s
+run 2 | E thinking off                 | in   6881 | cache read      0 | out   821 | words  462 | first word  1.04s | total  4.81s
+run 2 | F off + 40 words               | in   6892 | cache read      0 | out   107 | words   54 | first word  0.87s | total  1.56s
+run 2 | G off + JSON codes             | in   6959 | cache read      0 | out    17 | words    2 | first word  1.02s | total  1.23s
+run 2 | H 2 calls in a row             | in  13780 | cache read      0 | out   843 | words  437 | first word  1.32s | total  6.46s
+run 2 | I same 2 calls in parallel     | in  13781 | cache read      0 | out   918 | words  494 | first word  0.91s | total  5.12s
+run 2 | J bigger model, no up-front    | in   6879 | cache read      0 | out   922 | words  492 | first word  0.91s | total  7.69s
+run 2 | K 45k prompt, off + 40 words   | in  43237 | cache read      0 | out    96 | words   52 | first word  1.21s | total  1.76s
+run 2 | L 90k prompt, off + 40 words   | in  86355 | cache read      0 | out   101 | words   54 | first word  1.21s | total  1.80s
+run 2 | M 90k CACHED, off + 40 words   | in  86325 | cache read  86256 | out   112 | words   61 | first word  1.02s | total  1.70s
+run 3 | A baseline, default thinking   | in   6882 | cache read      0 | out  2891 | words  498 | first word  9.87s | total 14.57s
+run 3 | D effort low                   | in   6884 | cache read      0 | out  1725 | words  411 | first word  6.16s | total  9.83s
+run 3 | E thinking off                 | in   6878 | cache read      0 | out   771 | words  409 | first word  0.93s | total  4.59s
+run 3 | F off + 40 words               | in   6893 | cache read      0 | out   144 | words   71 | first word  0.85s | total  1.85s
+run 3 | G off + JSON codes             | in   6960 | cache read      0 | out    17 | words    2 | first word  0.95s | total  1.10s
+run 3 | H 2 calls in a row             | in  13779 | cache read      0 | out   762 | words  418 | first word  0.88s | total  5.81s
+run 3 | I same 2 calls in parallel     | in  13783 | cache read      0 | out   850 | words  442 | first word  0.93s | total  4.64s
+run 3 | J bigger model, no up-front    | in   6878 | cache read      0 | out   993 | words  532 | first word  0.89s | total  8.61s
+run 3 | K 45k prompt, off + 40 words   | in  43234 | cache read      0 | out   108 | words   56 | first word  0.91s | total  1.78s
+run 3 | L 90k prompt, off + 40 words   | in  86358 | cache read      0 | out    95 | words   50 | first word  1.02s | total  1.69s
+run 3 | M 90k CACHED, off + 40 words   | in  86325 | cache read  86256 | out   114 | words   60 | first word  1.02s | total  1.78s
+
+MEDIANS
+case                           | in tok | cached | out tok | words | 1st word |  total | ms/out tok
+A baseline, default thinking   |   6882 |      0 |    2881 |   498 |    8.58s | 14.04s |       5.0
+D effort low                   |   6884 |      0 |    1725 |   469 |    5.56s |  9.53s |       5.5
+E thinking off                 |   6881 |      0 |     796 |   428 |    0.93s |  4.81s |       6.0
+F off + 40 words               |   6893 |      0 |     107 |    54 |    0.85s |  1.56s |      14.6
+G off + JSON codes             |   6959 |      0 |      17 |     2 |    0.95s |  1.10s |      64.8
+H 2 calls in a row             |  13780 |      0 |     799 |   437 |    0.92s |  6.07s |       7.6
+I same 2 calls in parallel     |  13783 |      0 |     897 |   480 |    0.93s |  4.80s |       5.5
+J bigger model, no up-front    |   6879 |      0 |     993 |   532 |    0.90s |  8.61s |       8.3
+K 45k prompt, off + 40 words   |  43235 |      0 |      96 |    52 |    0.96s |  1.76s |      18.4
+L 90k prompt, off + 40 words   |  86358 |      0 |     100 |    54 |    1.21s |  1.80s |      17.8
+M 90k CACHED, off + 40 words   |  86325 |  86256 |     112 |    60 |    1.02s |  1.78s |      15.6

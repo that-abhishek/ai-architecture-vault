@@ -1,0 +1,62 @@
+{
+  "part": 20,
+  "name": "Half the Prompt. Same Wait.",
+  "slug": "20-half-the-prompt-same-wait",
+  "track": "engineering",
+  "topics": [
+    "inference",
+    "latency",
+    "cost"
+  ],
+  "published": "2026-10-18",
+  "reel_url": null,
+  "question": "How would you take an AI chatbot from 14 seconds to 1?",
+  "problem": "I halved my support bot's prompt to make it faster and it saved nothing. At 5 ms a token, its 500-word answer should take about 3 seconds; it took 14, because the rest was hidden thinking.",
+  "points_heading": "The three rules",
+  "points": [
+    "Measure output tokens before you trim the prompt. For this bot, the answer was the slow part.",
+    "On a lookup, switch thinking off. Turning effort down still leaves it thinking.",
+    "Have the model return codes and let your template write the sentence. For this bot, REFUND and FREE_PICKUP."
+  ],
+  "code": {
+    "file": "experiment/latency_levers.py",
+    "run": "pip install anthropic\nexport ANTHROPIC_API_KEY=...\npython experiment/latency_levers.py",
+    "what": "Times the same support question across six levers (thinking off, effort low, a 40-word cap, JSON codes, parallel calls, prompt size and caching) and prints the medians. My run is in experiment/run_log_levers.txt.",
+    "note": "Needs the anthropic package and an API key. About 10 minutes and roughly $0.15 on the smallest model."
+  },
+  "stands_on": null,
+  "title": "Why Halving Your Prompt Doesn't Make Your LLM Faster — Output Tokens, Thinking and Latency #shorts",
+  "badge": "ENGINEERING",
+  "cover_title": "HALF THE PROMPT. SAME WAIT.",
+  "cover_title_alt": "14 SECONDS TO 1.",
+  "end_card": null,
+  "caption": "ENGINEERING · How would you take an AI chatbot from 14 seconds to 1?\n\nI halved the prompt first. It did nothing.\n\nAn LLM reads your whole prompt in one pass, like one query fetching every row. It writes the answer one token per pass, about 5 ms each, and every token waits for the one before it. So response time follows output tokens, not prompt length.\n\nThe answer on screen was 500 words. At 5 ms a token, that's about 3 seconds. It took 14.\n\nThe rest was the model thinking. Hidden reasoning tokens are still output tokens, and your user waits through every one of them. Low effort still thought. Thinking off took it from 14 seconds to 5.\n\nWhat's still in those 5 seconds? Words, one pass each. So I stopped asking for sentences. The model now returns codes (REFUND, FREE_PICKUP) and my code writes the sentence. 5 seconds became 1, and the prompt never changed.\n\n3 rules to cut LLM response time:\n\n1. Measure output tokens before you trim the prompt. For this bot, the answer was the slow part.\n2. On a lookup, switch thinking off. Turning effort down still leaves it thinking.\n3. Have the model return codes and let your template write the sentence.\n\nOne small model, one question, 3 runs per case. I measured speed, not answer quality. That's the next part.\n\nSave this for your next latency review. Send it to whoever owns your chatbot's response time.\n\nCode and run log are in the open vault. Link in bio.\n\n#llm #aiengineering #llmlatency #aiagents #chatbot #promptengineering #systemdesign #backendengineering #genai #llmops",
+  "keywords": [
+    "llm latency",
+    "reduce llm response time",
+    "prompt length vs latency",
+    "output tokens latency",
+    "thinking tokens latency",
+    "disable thinking llm",
+    "prefill vs decode",
+    "llm structured output codes",
+    "chatbot response time",
+    "ai agent system design"
+  ],
+  "experiment": {
+    "id": null,
+    "variable": "Plant-then-break: give the viewer a tool (5 ms a token), show a number that breaks it, pause a beat, then name the cause, so the viewer spots the gap before it's said",
+    "hypothesis": "Viewers who reach the answer a beat before it's said feel smart, stay longer and save more",
+    "metric": "Average watch time (secondary: saves; comments that predict or claim the answer)",
+    "baseline": "Parts 18-19",
+    "win": null,
+    "result": null,
+    "decision": null,
+    "notes": "Plant-then-break structure; last take only; talking head shown only while looking into the lens, full-screen board or cards otherwise. No screen recording. Win line not set before posting."
+  },
+  "vault_artifact": "experiment/latency_levers.py",
+  "sources": "Own runs, Oct 11-12 2026, claude-haiku-5-5 (experiment/run_log.txt, experiment/run_log_levers.txt). Thinking-as-output and the disable switch: provider docs, checked Oct 11 2026.",
+  "runtime": "1:29",
+  "alt_text": "Whiteboard explainer: why halving an LLM prompt didn't speed up a support bot, how hidden thinking and long sentences take the time, and three rules that took it from 14 seconds to 1.",
+  "production_notes": "See script.md, Production notes."
+}

@@ -1,0 +1,17 @@
+# Oct 11 2026, claude-haiku-5-5, latency_experiment.py (second version). Copied from the terminal paste; the last value was cut off in the paste.
+
+run 1 | A long prompt, full answer     | in  6851 | out  3451 | visible words  846 | think 10.10s | write  6.39s | total 16.49s | thinking=True stop=end_turn
+run 1 | B half prompt, full answer     | in  3463 | out  2713 | visible words  737 | think  6.97s | write  6.02s | total 12.99s | thinking=True stop=end_turn
+run 1 | C long prompt, 40-word answer  | in  6862 | out   907 | visible words   49 | think  4.32s | write  0.00s | total  4.32s | thinking=True stop=end_turn
+run 2 | A long prompt, full answer     | in  6851 | out  2008 | visible words  469 | think  6.60s | write  4.43s | total 11.03s | thinking=True stop=end_turn
+run 2 | B half prompt, full answer     | in  3463 | out  3210 | visible words  761 | think  9.46s | write  5.97s | total 15.43s | thinking=True stop=end_turn
+run 2 | C long prompt, 40-word answer  | in  6862 | out   748 | visible words   36 | think  3.95s | write  0.11s | total  4.06s | thinking=True stop=end_turn
+run 3 | A long prompt, full answer     | in  6851 | out  2334 | visible words  589 | think  6.85s | write  5.17s | total 12.02s | thinking=True stop=end_turn
+run 3 | B half prompt, full answer     | in  3463 | out  2746 | visible words  718 | think  7.80s | write  5.25s | total 13.05s | thinking=True stop=end_turn
+run 3 | C long prompt, 40-word answer  | in  6862 | out  1455 | visible words   43 | think  6.89s | write  0.00s | total  6.89s | thinking=True stop=end_turn
+
+MEDIANS
+case                           | in tok | out tok | words |  think |  write |  total | ms/out tok
+A long prompt, full answer     |   6851 |    2334 |   589 |  6.85s |  5.17s | 12.02s |       5.1
+B half prompt, full answer     |   3463 |    2746 |   737 |  7.80s |  5.97s | 13.05s |       4.8
+C long prompt, 40-word answer  |   6862 |     907 |    43 |  4.32s |  0.00s |  4.32s |       4.

@@ -14,6 +14,7 @@ Newest first.
 
 | Part | Reel | The question | Topics | Track | Code |
 |---|---|---|---|---|---|
+| 20 | [Half the Prompt. Same Wait.](parts/20-half-the-prompt-same-wait/) | How would you take an AI chatbot from 14 seconds to 1? | `inference` `latency` `cost` | Engineering | ✓ |
 | 19 | [Filter On. Answers Gone.](parts/19-filter-on-answers-gone/) | How do you build an AI search agent that respects user roles and still finds the right document? | `rag` `reranking` `access control` | Engineering |  |
 | 18 | [Thinking Off. Flight Missed.](parts/18-thinking-off-flight-missed/) | How do you make an agent smarter without training a new model? | `agents` `reasoning` `cost` | Engineering | ✓ |
 | 17 | [Saved Tokens. Wrong City.](parts/17-saved-tokens-wrong-city/) | Should an agent remember with a running summary or a memory graph? | `agents` `memory` | Engineering | ✓ |

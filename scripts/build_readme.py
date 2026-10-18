@@ -81,7 +81,7 @@ def part_readme(p, by_number):
         lines += ["## The code" if code.get("run") else "## The template", "",
                   f"[`{code['file']}`]({code['file']}). {code['what']}", ""]
         if code.get("run"):
-            lines += ["```bash", code["run"], "```", "", "Standard library only. Running it executes the self-test.", ""]
+            lines += ["```bash", code["run"], "```", "", code.get("note") or "Standard library only. Running it executes the self-test.", ""]
 
     stands = p.get("stands_on")
     if stands and stands.get("part") in by_number:
