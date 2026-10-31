@@ -1,0 +1,41 @@
+[1]
+How would you make a support bot forget a phone number? Mine deleted it, and it stayed in the next three prompts.
+
+[2]
+Early on, a customer gives my bot a backup number.
+
+[3]
+Later she says, delete it. Memory deletes it.
+
+[4]
+But each reply also carries the last ten turns of chat, word for word.
+
+[5]
+Her number is still in there.
+
+[6]
+Rule one: before you build a delete, list every place the customer's words are copied. For this bot, memory and the chat history.
+
+[7]
+Nobody thinks of chat history as storage. The delete never touched it.
+
+[8]
+Her number left the prompt only when it aged out of the window, three replies later.
+
+[9]
+In the version with a running summary, it never left.
+
+[10]
+Rule two: on a withdrawal, redact the original message, not just the stored fact. For this bot, her message now reads "number removed".
+
+[11]
+With redaction, the number was gone from the very next prompt.
+
+[12]
+My test didn't look in memory. It searched the prompt text itself, because the prompt is all the model ever sees.
+
+[13]
+Rule three: test a delete by searching the next prompt, not the store. For this bot, search the prompt after her request for the number.
+
+[14]
+This ran as a simulation, with no model called. The code is in the open vault.

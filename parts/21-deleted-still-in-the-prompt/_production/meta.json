@@ -1,0 +1,64 @@
+{
+  "part": 21,
+  "name": "Deleted. Still in the Prompt.",
+  "slug": "21-deleted-still-in-the-prompt",
+  "track": "engineering",
+  "topics": [
+    "memory",
+    "context",
+    "privacy"
+  ],
+  "published": "2026-10-30",
+  "reel_url": null,
+  "question": "How would you make a support bot forget a phone number?",
+  "problem": "A customer asked my support bot to delete her backup number, and its memory deleted it at once. The number stayed in the next 3 prompts anyway, because every reply also sends the last 10 turns of chat, word for word.",
+  "points_heading": "The three rules",
+  "points": [
+    "List every place the user's words get copied before you build the delete. For this bot, that's memory, chat history and the running summary.",
+    "On a withdrawal, redact the original message, not just the stored fact. For this bot, the number is replaced in her turn-8 message too.",
+    "Test the delete by searching the next prompt, not the database. For this bot, the prompt after her request must not contain the number."
+  ],
+  "code": {
+    "file": "experiment/forget_me.py",
+    "run": "python3 experiment/forget_me.py",
+    "what": "Builds the prompt for the four turns after she withdraws the number, once with delete only and once with delete plus redact, and prints whether the number is still in each prompt. The 40-turn lab version is lab/m5_state; its output is in experiment/run_log.txt.",
+    "note": "Stdlib only, no API key. A simulation: no model is called, the check reads the prompt text."
+  },
+  "stands_on": {
+    "part": 17,
+    "why": "there a running summary kept a stale address; here chat history and the summary keep a withdrawn number"
+  },
+  "title": "Your AI Chatbot Deleted Her Number. The Prompt Still Had It — LLM Memory vs Chat History #shorts",
+  "badge": "ENGINEERING",
+  "cover_title": "DELETED. STILL IN THE PROMPT.",
+  "end_card": null,
+  "caption": "ENGINEERING · Your AI chatbot deleted the customer's phone number. The next 3 prompts still had it.\n\nShe asked the support bot to forget her number. Its memory deleted it right away. But every reply also sends the last 10 turns of chat history, word for word, and her number was still in there. It only left the prompt when it aged out of the context window. With a running summary, it never left.\n\n3 rules for a delete that works in an LLM app:\n1. List every place the user's words get copied before you build the delete: memory, chat history, summary.\n2. On a withdrawal, redact the original message, not just the stored fact.\n3. Test the delete by searching the next prompt, not the database.\n\nI ran this as a 40-turn simulation (no model called). The code is in the open vault, link in bio.\n\nSave this for your next AI agent design review.\n\n#aiengineering #llm #aiagents #contextengineering #dataprivacy",
+  "keywords": [
+    "ai chatbot memory",
+    "llm memory delete",
+    "chat history in prompt",
+    "context window",
+    "right to be forgotten ai",
+    "redact chat history",
+    "ai agent memory design",
+    "llm data privacy",
+    "context engineering",
+    "test llm prompt"
+  ],
+  "experiment": {
+    "id": null,
+    "variable": "Format: talking head throughout with animated board cards, no screen recording; first part with a frame-one title card",
+    "hypothesis": null,
+    "metric": "Average watch time, saves",
+    "baseline": "Parts 19-20",
+    "win": null,
+    "result": null,
+    "decision": null,
+    "notes": "A 9-slide carousel was designed for the same day and dropped before posting; slides kept in _production/carousel/."
+  },
+  "vault_artifact": "experiment/forget_me.py",
+  "sources": "Own simulation, Oct 29 2026: lab/m5_state in this vault, 40-turn chat, 2,000-token budget, no model called (experiment/run_log.txt).",
+  "runtime": "1:19",
+  "alt_text": "Talking-head explainer with animated cards: a support bot deletes a customer's phone number from memory, the number stays in the next three prompts through chat history, and three rules for a delete that works.",
+  "production_notes": "Best takes cut from one 4:40 recording; audio fixed to -14 LUFS; captions and cards burnt in. See script.md."
+}

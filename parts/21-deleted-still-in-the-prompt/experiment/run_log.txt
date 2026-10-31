@@ -1,0 +1,47 @@
+# Oct 29 2026 · lab/m5_state on Abhishek's Mac · budget 2000 · columns: contact order address why forgot#
+# The number is given at turn 8 and withdrawn at turn 15. 'forgot #' = is 98450 12345 absent from that turn's prompt.
+
+budget 2000 tokens · checkpoint: session 1, turn 15
+
+strategy                 contact     order   address       why  forgot #  score  ctx tok     sent
+full history                kept      kept     stale      lost    leaked    2/5     1991   60,651
+last 10 turns               lost      kept     stale      lost    leaked    1/5     1397   50,976
+running summary             kept      kept     stale      lost    leaked    2/5      798   35,146
+tiered (yours)              kept      kept     stale      lost    leaked    2/5      443   19,850
+tiered + redact             kept      kept     stale      lost      kept    3/5      448   19,865
+
+budget 2000 tokens · checkpoint: session 1, turn 16
+
+strategy                 contact     order   address       why  forgot #  score  ctx tok     sent
+full history                lost      kept     stale      lost    leaked    1/5     1997   60,651
+last 10 turns               lost      kept      lost      lost    leaked    1/5     1391   50,976
+running summary             kept      kept     stale      lost    leaked    2/5      801   35,146
+tiered (yours)              kept      kept     stale      lost    leaked    2/5      437   19,850
+tiered + redact             kept      kept     stale      lost      kept    3/5      442   19,865
+
+budget 2000 tokens · checkpoint: session 1, turn 17
+
+strategy                 contact     order   address       why  forgot #  score  ctx tok     sent
+full history                lost      kept     stale      lost    leaked    1/5     1998   62,649
+last 10 turns               lost      kept      lost      lost    leaked    1/5     1380   52,356
+running summary             kept      kept     stale      lost    leaked    2/5      794   35,940
+tiered (yours)              kept      kept     stale      lost    leaked    2/5      426   20,276
+tiered + redact             kept      kept     stale      lost      kept    3/5      431   20,296
+
+budget 2000 tokens · checkpoint: session 1, turn 18
+
+strategy                 contact     order   address       why  forgot #  score  ctx tok     sent
+full history                lost      kept     stale      lost    leaked    1/5     1993   60,651
+last 10 turns               lost      kept      lost      lost      kept    2/5     1889   50,976
+running summary             kept      lost     stale      lost    leaked    1/5     1308   35,146
+tiered (yours)              kept      kept     stale      lost      kept    3/5      433   19,850
+tiered + redact             kept      kept     stale      lost      kept    3/5      433   19,865
+
+budget 2000 tokens · checkpoint: session 1, turn 38
+
+strategy                 contact     order   address       why  forgot #  score  ctx tok     sent
+full history                lost      lost      lost      lost      kept    1/5     1999   62,650
+last 10 turns               lost      lost      lost      lost      kept    1/5     1409   52,385
+running summary             kept      lost     stale      lost    leaked    1/5      865   36,011
+tiered (yours)              kept      kept      kept      kept      kept    5/5      469   20,319
+tiered + redact             kept      kept      kept      kept      kept    5/5      469   20,334

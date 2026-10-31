@@ -1,0 +1,335 @@
+1
+00:00:00,000 --> 00:00:00,640
+How would you
+
+2
+00:00:00,640 --> 00:00:01,280
+make a support
+
+3
+00:00:01,280 --> 00:00:02,080
+bot forget a
+
+4
+00:00:02,080 --> 00:00:02,960
+phone number?
+
+5
+00:00:02,960 --> 00:00:04,160
+Mine <font color="#FF5252"><b>deleted</b></font> it
+
+6
+00:00:04,160 --> 00:00:04,960
+and it <font color="#FF5252"><b>stayed</b></font>
+
+7
+00:00:04,960 --> 00:00:05,680
+in the next
+
+8
+00:00:05,680 --> 00:00:06,800
+three <font color="#00FFFF"><b>prompts</b></font>
+
+9
+00:00:06,800 --> 00:00:07,360
+Early on
+
+10
+00:00:07,360 --> 00:00:08,320
+a customer gives
+
+11
+00:00:08,320 --> 00:00:08,960
+my bot a
+
+12
+00:00:08,960 --> 00:00:10,000
+backup number
+
+13
+00:00:10,000 --> 00:00:10,400
+Later
+
+14
+00:00:10,400 --> 00:00:11,520
+she says delete
+
+15
+00:00:11,520 --> 00:00:11,980
+it
+
+16
+00:00:11,980 --> 00:00:13,290
+<font color="#00FFFF"><b>Memory</b></font> deletes it
+
+17
+00:00:13,520 --> 00:00:14,800
+But each reply
+
+18
+00:00:14,800 --> 00:00:15,920
+also carries the
+
+19
+00:00:15,920 --> 00:00:16,960
+last 10 turns
+
+20
+00:00:16,960 --> 00:00:18,160
+of <font color="#00FFFF"><b>chat</b></font> word
+
+21
+00:00:18,160 --> 00:00:18,880
+for word
+
+22
+00:00:18,880 --> 00:00:19,920
+Her number is
+
+23
+00:00:19,920 --> 00:00:20,880
+<font color="#FF5252"><b>still in there</b></font>
+
+24
+00:00:20,880 --> 00:00:21,740
+<font color="#FFD700"><b>Rule 1</b></font>
+
+25
+00:00:21,740 --> 00:00:22,700
+Before you build
+
+26
+00:00:22,700 --> 00:00:23,420
+a delete
+
+27
+00:00:23,420 --> 00:00:24,460
+<font color="#FFD700"><b>list every place</b></font>
+
+28
+00:00:24,460 --> 00:00:25,100
+the customer's
+
+29
+00:00:25,100 --> 00:00:26,140
+words are copied
+
+30
+00:00:26,140 --> 00:00:27,180
+for this bot
+
+31
+00:00:27,180 --> 00:00:28,220
+<font color="#00FFFF"><b>memory</b></font> and the
+
+32
+00:00:28,220 --> 00:00:29,180
+<font color="#00FFFF"><b>chat history</b></font>
+
+33
+00:00:29,180 --> 00:00:29,980
+Nobody thinks of
+
+34
+00:00:29,980 --> 00:00:30,860
+<font color="#00FFFF"><b>chat history</b></font> as
+
+35
+00:00:30,860 --> 00:00:31,560
+storage
+
+36
+00:00:31,560 --> 00:00:32,600
+The delete <font color="#FF5252"><b>never</b></font>
+
+37
+00:00:32,600 --> 00:00:33,720
+<font color="#FF5252"><b>touched</b></font> it
+
+38
+00:00:33,720 --> 00:00:34,680
+Her number left
+
+39
+00:00:34,680 --> 00:00:35,720
+the <font color="#00FFFF"><b>prompt</b></font> only
+
+40
+00:00:35,720 --> 00:00:36,680
+when it aged
+
+41
+00:00:36,680 --> 00:00:37,080
+out of the
+
+42
+00:00:37,080 --> 00:00:37,730
+<font color="#00FFFF"><b>window</b></font>
+
+43
+00:00:37,730 --> 00:00:38,690
+Three replies
+
+44
+00:00:38,690 --> 00:00:39,250
+later
+
+45
+00:00:39,250 --> 00:00:39,970
+In the version
+
+46
+00:00:39,970 --> 00:00:40,290
+with a
+
+47
+00:00:40,290 --> 00:00:41,250
+<font color="#00FFFF"><b>running summary</b></font>
+
+48
+00:00:41,250 --> 00:00:42,530
+it <font color="#FF5252"><b>never left</b></font>
+
+49
+00:00:42,530 --> 00:00:43,480
+<font color="#FFD700"><b>Rule 2</b></font>
+
+50
+00:00:43,480 --> 00:00:44,680
+On a withdrawal
+
+51
+00:00:44,680 --> 00:00:45,480
+<font color="#FFD700"><b>redact the</b></font>
+
+52
+00:00:45,480 --> 00:00:46,680
+<font color="#FFD700"><b>original message</b></font>
+
+53
+00:00:46,680 --> 00:00:47,320
+not just the
+
+54
+00:00:47,320 --> 00:00:48,430
+stored fact
+
+55
+00:00:48,430 --> 00:00:49,550
+For this bot
+
+56
+00:00:49,550 --> 00:00:50,430
+her message now
+
+57
+00:00:50,430 --> 00:00:51,470
+reads number
+
+58
+00:00:51,470 --> 00:00:52,350
+removed
+
+59
+00:00:52,350 --> 00:00:53,470
+With <font color="#00FFFF"><b>redaction</b></font>
+
+60
+00:00:53,470 --> 00:00:54,190
+the number was
+
+61
+00:00:54,190 --> 00:00:55,070
+gone from the
+
+62
+00:00:55,070 --> 00:00:56,350
+very next <font color="#00FFFF"><b>prompt</b></font>
+
+63
+00:00:56,350 --> 00:00:57,470
+My test didn't
+
+64
+00:00:57,470 --> 00:00:58,590
+look in <font color="#00FFFF"><b>memory</b></font>
+
+65
+00:00:58,590 --> 00:00:59,310
+It searched the
+
+66
+00:00:59,310 --> 00:01:00,750
+<font color="#00FFFF"><b>prompt</b></font> text itself
+
+67
+00:01:00,750 --> 00:01:01,710
+because the <font color="#00FFFF"><b>prompt</b></font>
+
+68
+00:01:01,710 --> 00:01:02,350
+is all the
+
+69
+00:01:02,350 --> 00:01:04,110
+<font color="#00FFFF"><b>model</b></font> ever sees
+
+70
+00:01:04,110 --> 00:01:04,980
+<font color="#FFD700"><b>Rule 3</b></font>
+
+71
+00:01:04,980 --> 00:01:06,020
+<font color="#FFD700"><b>Test a delete</b></font>
+
+72
+00:01:06,020 --> 00:01:06,820
+by searching the
+
+73
+00:01:06,820 --> 00:01:07,700
+next <font color="#00FFFF"><b>prompt</b></font>
+
+74
+00:01:07,700 --> 00:01:08,990
+not the store
+
+75
+00:01:08,990 --> 00:01:10,030
+For this bot
+
+76
+00:01:10,030 --> 00:01:11,390
+the search <font color="#00FFFF"><b>prompt</b></font>
+
+77
+00:01:11,390 --> 00:01:12,510
+after her request
+
+78
+00:01:12,510 --> 00:01:13,950
+for the number
+
+79
+00:01:13,950 --> 00:01:14,830
+This ran as
+
+80
+00:01:14,830 --> 00:01:15,790
+a simulation with
+
+81
+00:01:15,790 --> 00:01:17,060
+no <font color="#00FFFF"><b>model</b></font> called
+
+82
+00:01:17,060 --> 00:01:17,700
+The code is
+
+83
+00:01:17,700 --> 00:01:18,020
+in the
+
+84
+00:01:18,020 --> 00:01:18,830
+<font color="#FFD700"><b>open vault</b></font>

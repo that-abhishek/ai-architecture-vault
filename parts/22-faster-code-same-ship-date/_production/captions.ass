@@ -1,0 +1,115 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins ExtraBold,88,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,6,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.22,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}How
+Dialogue: 0,0:00:00.48,0:00:01.44,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}would you redesign
+Dialogue: 0,0:00:01.44,0:00:01.60,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}an
+Dialogue: 0,0:00:01.60,0:00:02.40,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&HFFFF00&}engineering team{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.40,0:00:03.36,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}for an AI
+Dialogue: 0,0:00:03.36,0:00:04.16,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}instead of adding
+Dialogue: 0,0:00:04.16,0:00:05.20,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}AI to it?
+Dialogue: 0,0:00:05.52,0:00:07.04,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}Around 1900
+Dialogue: 0,0:00:07.04,0:00:07.84,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}factories swapped
+Dialogue: 0,0:00:08.08,0:00:09.04,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}the {\c&HFFFF00&}steam engine{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.04,0:00:09.36,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}for an
+Dialogue: 0,0:00:09.36,0:00:10.54,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&HFFFF00&}electric motor{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.54,0:00:11.26,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}And kept
+Dialogue: 0,0:00:11.26,0:00:12.30,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}everything else
+Dialogue: 0,0:00:12.30,0:00:13.42,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}Productivity
+Dialogue: 0,0:00:13.42,0:00:14.25,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&H5252FF&}barely moved{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.54,0:00:15.18,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}You do the
+Dialogue: 0,0:00:15.18,0:00:15.82,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}same when you
+Dialogue: 0,0:00:15.82,0:00:16.38,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}give every
+Dialogue: 0,0:00:16.38,0:00:17.26,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}engineer an
+Dialogue: 0,0:00:17.26,0:00:17.93,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&HFFFF00&}AI assistant{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.40,0:00:19.36,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}Code gets written
+Dialogue: 0,0:00:19.36,0:00:20.00,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}faster
+Dialogue: 0,0:00:20.00,0:00:20.32,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}but the
+Dialogue: 0,0:00:20.32,0:00:21.20,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&HFFFF00&}pull request{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.20,0:00:21.92,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&H5252FF&}still waits{\c&HFFFFFF&} for
+Dialogue: 0,0:00:21.92,0:00:23.12,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}a senior's review
+Dialogue: 0,0:00:23.12,0:00:23.52,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}in a
+Dialogue: 0,0:00:23.52,0:00:24.38,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&H5252FF&}longer queue{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.64,0:00:25.44,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&H00D7FF&}Rule one{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.44,0:00:26.48,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&H00D7FF&}measure the flow{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.48,0:00:27.44,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&H00D7FF&}not the step{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.44,0:00:28.08,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}For a dev
+Dialogue: 0,0:00:28.08,0:00:28.72,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}team that's
+Dialogue: 0,0:00:28.72,0:00:29.52,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&H00D7FF&}commit to{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.52,0:00:30.21,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&H00D7FF&}production{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.56,0:00:31.20,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}Next
+Dialogue: 0,0:00:31.20,0:00:32.40,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}the AI owns
+Dialogue: 0,0:00:32.40,0:00:33.47,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}one {\c&HFFFF00&}whole task{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.92,0:00:34.96,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}it reviews every
+Dialogue: 0,0:00:34.96,0:00:35.76,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}single pull
+Dialogue: 0,0:00:35.76,0:00:36.46,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}request
+Dialogue: 0,0:00:36.46,0:00:37.18,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}And sends back
+Dialogue: 0,0:00:37.18,0:00:38.38,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&HFFFF00&}comments{\c&HFFFFFF&} before a
+Dialogue: 0,0:00:38.38,0:00:39.19,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}human looks
+Dialogue: 0,0:00:39.58,0:00:40.86,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}Seniors now read
+Dialogue: 0,0:00:40.86,0:00:41.73,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}cleaner codes
+Dialogue: 0,0:00:41.98,0:00:43.02,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}Every pull request
+Dialogue: 0,0:00:43.02,0:00:43.74,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&H5252FF&}still waits{\c&HFFFFFF&} for
+Dialogue: 0,0:00:43.74,0:00:44.38,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}a senior to
+Dialogue: 0,0:00:44.38,0:00:45.00,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}approve it
+Dialogue: 0,0:00:45.36,0:00:46.16,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&H00D7FF&}Rule two{\c&HFFFFFF&}
+Dialogue: 0,0:00:46.16,0:00:47.04,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&H00D7FF&}Give the AI{\c&HFFFFFF&}
+Dialogue: 0,0:00:47.04,0:00:48.16,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&H00D7FF&}a whole task{\c&HFFFFFF&}
+Dialogue: 0,0:00:48.16,0:00:48.88,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}not a slice
+Dialogue: 0,0:00:48.88,0:00:50.00,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}of somebody else's
+Dialogue: 0,0:00:50.24,0:00:50.88,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}For a dev
+Dialogue: 0,0:00:50.88,0:00:51.28,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}team
+Dialogue: 0,0:00:51.28,0:00:51.60,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}that's
+Dialogue: 0,0:00:51.60,0:00:52.92,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&H00D7FF&}first pass review{\c&HFFFFFF&}
+Dialogue: 0,0:00:52.92,0:00:53.14,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}Then
+Dialogue: 0,0:00:53.56,0:00:54.44,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}ask why every
+Dialogue: 0,0:00:54.44,0:00:55.48,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}pull request needs
+Dialogue: 0,0:00:55.48,0:00:56.63,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}a senior approval
+Dialogue: 0,0:00:57.08,0:00:57.80,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}because nobody
+Dialogue: 0,0:00:57.80,0:00:58.52,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}could cheaply
+Dialogue: 0,0:00:58.52,0:00:59.32,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}predict which
+Dialogue: 0,0:00:59.32,0:00:59.72,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}change
+Dialogue: 0,0:00:59.72,0:01:00.20,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&H5252FF&}breaks the{\c&HFFFFFF&}
+Dialogue: 0,0:01:00.20,0:01:00.82,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&H5252FF&}production{\c&HFFFFFF&}
+Dialogue: 0,0:01:01.18,0:01:01.40,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}Score
+Dialogue: 0,0:01:01.66,0:01:02.30,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}that {\c&HFFFF00&}risk{\c&HFFFFFF&} with
+Dialogue: 0,0:01:02.30,0:01:03.34,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}a {\c&HFFFF00&}model{\c&HFFFFFF&} and
+Dialogue: 0,0:01:03.34,0:01:04.54,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}low risk changes
+Dialogue: 0,0:01:04.54,0:01:05.53,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}merge on tests
+Dialogue: 0,0:01:05.82,0:01:07.18,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}while seniors see
+Dialogue: 0,0:01:07.18,0:01:07.74,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}only the
+Dialogue: 0,0:01:07.74,0:01:08.68,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&H5252FF&}risky ones{\c&HFFFFFF&}
+Dialogue: 0,0:01:08.68,0:01:09.96,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}The {\c&HFFFF00&}decision{\c&HFFFFFF&} moved
+Dialogue: 0,0:01:09.96,0:01:10.84,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}from the senior
+Dialogue: 0,0:01:10.84,0:01:11.67,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}to the {\c&HFFFF00&}system{\c&HFFFFFF&}
+Dialogue: 0,0:01:12.04,0:01:12.92,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&H00D7FF&}Rule three{\c&HFFFFFF&}
+Dialogue: 0,0:01:12.92,0:01:14.20,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&H00D7FF&}Redesign the rules{\c&HFFFFFF&}
+Dialogue: 0,0:01:14.20,0:01:15.16,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}that exist because
+Dialogue: 0,0:01:15.16,0:01:15.72,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}you could not
+Dialogue: 0,0:01:15.72,0:01:16.14,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}predict
+Dialogue: 0,0:01:16.44,0:01:17.16,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}For a dev
+Dialogue: 0,0:01:17.16,0:01:17.48,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}team
+Dialogue: 0,0:01:17.48,0:01:17.80,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}that's
+Dialogue: 0,0:01:17.80,0:01:18.92,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&H00D7FF&}mandatory senior{\c&HFFFFFF&}
+Dialogue: 0,0:01:18.92,0:01:19.64,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&H00D7FF&}approval{\c&HFFFFFF&}
+Dialogue: 0,0:01:19.64,0:01:20.84,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}Review is also
+Dialogue: 0,0:01:20.84,0:01:21.48,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}how a team
+Dialogue: 0,0:01:21.48,0:01:22.60,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}learns its code
+Dialogue: 0,0:01:22.60,0:01:23.40,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}The next part
+Dialogue: 0,0:01:23.40,0:01:24.04,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}is what you
+Dialogue: 0,0:01:24.04,0:01:24.76,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&H5252FF&}lose{\c&HFFFFFF&} when it
+Dialogue: 0,0:01:24.76,0:01:25.21,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}goes
+Dialogue: 0,0:01:25.56,0:01:26.36,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}This was the
+Dialogue: 0,0:01:26.36,0:01:27.48,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}product track and
+Dialogue: 0,0:01:27.48,0:01:28.36,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}the blueprint is
+Dialogue: 0,0:01:28.36,0:01:28.60,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}in the
+Dialogue: 0,0:01:28.60,0:01:29.23,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&H00D7FF&}open vault{\c&HFFFFFF&}

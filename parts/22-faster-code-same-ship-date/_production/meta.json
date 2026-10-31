@@ -1,0 +1,57 @@
+{
+  "part": 22,
+  "name": "Faster Code. Same Ship Date.",
+  "slug": "22-faster-code-same-ship-date",
+  "track": "product",
+  "topics": [
+    "teams",
+    "adoption"
+  ],
+  "published": "2026-10-31",
+  "reel_url": null,
+  "question": "How would you redesign an engineering team for AI, instead of adding AI to it?",
+  "problem": "Every engineer gets an AI coding assistant and code gets written faster, but each pull request still waits in the same queue for a senior's review, so nothing ships sooner. Factories around 1900 made the same move: they swapped the steam engine for an electric motor, kept everything else, and productivity barely moved.",
+  "points_heading": "The three rules",
+  "points": [
+    "Measure the flow, not the step. For a dev team, that's commit to production.",
+    "Give the AI a whole task, not a slice of someone else's. For a dev team, that's first-pass code review.",
+    "Redesign the rules that exist because you couldn't predict. For a dev team, that's mandatory senior approval."
+  ],
+  "stands_on": {
+    "part": 20,
+    "why": "there halving the prompt left the wait unchanged because the time was spent elsewhere; here faster code-writing leaves the ship date unchanged because the time is spent in the review queue"
+  },
+  "title": "Faster Code, Same Ship Date — How to Redesign an Engineering Team for AI #shorts",
+  "badge": "PRODUCT",
+  "cover_title": "FASTER CODE. SAME SHIP DATE.",
+  "end_card": null,
+  "caption": "PRODUCT · How would you redesign an engineering team for AI, instead of adding AI to it?\n\nEvery engineer gets an AI coding assistant. Code gets written faster. Release dates don't move, because every pull request still waits in the same senior review queue.\n\nFactories hit the same wall around 1900. They swapped the steam engine for an electric motor and kept everything else, and productivity barely moved. The gains came only when they redrew the factory around the flow of work.\n\nThree rules for AI adoption in an engineering team:\n\n1. Measure the flow, not the step. For a dev team, that's commit to production.\n2. Give the AI a whole task, not a slice of someone else's. For a dev team, that's first-pass code review.\n3. Redesign the rules that exist because you couldn't predict. For a dev team, that's mandatory senior approval.\n\nSave this for the next \"let's add AI to it\" planning meeting.\nBlueprint in the open vault, link in bio.\n\n#systemdesign #engineeringmanagement #aiengineering #softwareengineering #developerproductivity",
+  "keywords": [
+    "ai adoption engineering team",
+    "ai coding assistant productivity",
+    "developer productivity ai",
+    "code review bottleneck",
+    "engineering management ai",
+    "point solution system solution",
+    "power and prediction",
+    "redesign team for ai",
+    "pull request review queue",
+    "general purpose technology"
+  ],
+  "experiment": {
+    "id": null,
+    "variable": "First product-track part since Part 14; concept part with no build-first experiment; talking head with animated cards and a synthesized music bed",
+    "hypothesis": null,
+    "metric": "Average watch time, saves",
+    "baseline": "Parts 20-21",
+    "win": null,
+    "result": null,
+    "decision": null,
+    "notes": "First recording (café) was too noisy; voice isolation and a voice clone were tried and rejected; re-shot at home, take 3 used."
+  },
+  "vault_artifact": null,
+  "sources": "Agrawal, Gans and Goldfarb, Power and Prediction, ch. 1-3 (point, application and system solutions). Paul A. David, 'The Dynamo and the Computer', American Economic Review (Papers and Proceedings), May 1990: no manufacturing productivity impact from factory electrification before the early 1920s; gains came with unit drive and single-floor layouts.",
+  "runtime": "1:29",
+  "alt_text": "Talking-head explainer with animated cards: a factory swaps its steam engine for a motor with no gain, an engineering team adds AI assistants but pull requests still queue for senior review, and the redesign scores each change's risk so low-risk changes merge on tests.",
+  "production_notes": "Take 3 of a home recording; restarts and long pauses cut; audio fixed to -14 LUFS; captions, cards, sound effects and an original music bed burnt in. Card code and stems in raw/22-faster-code-same-ship-date/animation/."
+}

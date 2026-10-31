@@ -1,0 +1,49 @@
+HOOK
+
+How would you redesign an engineering team for AI, instead of adding AI to it?
+
+
+PANEL 1
+
+Around 1900, factories swapped the steam engine for an electric motor and kept everything else.
+
+Productivity barely moved.
+
+You do the same when you give every engineer an AI assistant.
+
+Code gets written faster, but the pull request still waits for a senior's review, in a longer queue.
+
+Rule one: measure the flow, not the step. For a dev team, that's commit to production.
+
+
+PANEL 2
+
+Next, the AI owns one whole task.
+
+It reviews every pull request first and sends back comments before a human looks.
+
+Seniors now read cleaner code.
+
+Every pull request still waits for a senior to approve it.
+
+Rule two: give the AI a whole task, not a slice of someone else's. For a dev team, that's first-pass review.
+
+
+PANEL 3
+
+Then ask why every pull request needs a senior's approval.
+
+Nobody could cheaply predict which change breaks production.
+
+Score that risk with a model, and low-risk changes merge on tests while seniors see only the risky ones.
+
+The decision moved from the senior to the system.
+
+Rule three: redesign the rules that exist because you couldn't predict. For a dev team, that's mandatory senior approval.
+
+
+CLOSE
+
+Review is also how a team learns its code. The next part is what you lose when it goes.
+
+This was the product track, and the blueprint is in the open vault.
