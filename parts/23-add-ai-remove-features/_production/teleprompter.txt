@@ -1,0 +1,9 @@
+When you add AI to your product, which features should you remove? Start with your most-used one.
+
+Take airports for example. You arrive three hours early because traffic might go wrong or security might take long, so they build lounges and shops around your wait. Those lounges are covering a prediction nobody could make.
+
+Or your tracking screen. Customers open it six times per order, and your team reports that as engagement. They open it because they don't trust "arriving by seven". If your AI gets the arrival time right, they stop checking. Or your daily standup meeting. It exists because nobody can predict the ship date. All three look like success: high revenue, high usage, full attendance. So nobody removes them.
+
+Here's the test. If you knew the answer in advance, would this feature still exist? If not, it goes on the list. You don't remove it on launch day. First check that the AI's predictions hold up, then shrink it as usage falls. Write that down first, so the falling graph counts as the win.
+
+Which feature of yours fails that test? The blueprint is in the open vault. This is the product track.

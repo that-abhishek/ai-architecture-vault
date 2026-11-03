@@ -1,0 +1,93 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins ExtraBold,88,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,6,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.88,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}When you add
+Dialogue: 0,0:00:00.88,0:00:01.60,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&HFFFF00&}AI{\c&HFFFFFF&} to your
+Dialogue: 0,0:00:01.60,0:00:02.24,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}product
+Dialogue: 0,0:00:02.24,0:00:02.96,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}which {\c&H00D7FF&}features{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.96,0:00:04.08,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}should you {\c&H5252FF&}remove?{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.08,0:00:04.88,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}Start with the
+Dialogue: 0,0:00:04.88,0:00:06.14,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}most used one
+Dialogue: 0,0:00:06.14,0:00:07.26,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}Take airports for
+Dialogue: 0,0:00:07.26,0:00:08.06,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}example
+Dialogue: 0,0:00:08.06,0:00:08.94,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}You arrive three
+Dialogue: 0,0:00:08.94,0:00:09.74,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}hours early
+Dialogue: 0,0:00:09.74,0:00:10.14,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}because the
+Dialogue: 0,0:00:10.14,0:00:11.02,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&H5252FF&}traffic{\c&HFFFFFF&} might go
+Dialogue: 0,0:00:11.02,0:00:12.30,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}wrong or {\c&H5252FF&}security{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.30,0:00:13.36,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}might take long
+Dialogue: 0,0:00:13.36,0:00:14.08,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}So they build
+Dialogue: 0,0:00:14.08,0:00:15.28,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&HFFFF00&}lounges{\c&HFFFFFF&} and {\c&HFFFF00&}shops{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.28,0:00:16.72,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}around your wait
+Dialogue: 0,0:00:16.72,0:00:18.08,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}Those {\c&HFFFF00&}lounges{\c&HFFFFFF&} are
+Dialogue: 0,0:00:18.08,0:00:18.88,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&HFFFF00&}covering{\c&HFFFFFF&} a
+Dialogue: 0,0:00:18.88,0:00:19.92,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&HFFFF00&}prediction{\c&HFFFFFF&} nobody
+Dialogue: 0,0:00:19.92,0:00:20.75,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}could make
+Dialogue: 0,0:00:20.88,0:00:21.92,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}Or your tracking
+Dialogue: 0,0:00:21.92,0:00:22.64,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}screen
+Dialogue: 0,0:00:22.64,0:00:23.76,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}Customers open it
+Dialogue: 0,0:00:23.76,0:00:24.72,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}six times per
+Dialogue: 0,0:00:24.72,0:00:25.84,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}order and your
+Dialogue: 0,0:00:25.84,0:00:26.80,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}team reports that
+Dialogue: 0,0:00:26.80,0:00:28.20,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}as an {\c&H5252FF&}engagement{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.20,0:00:28.63,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}They
+Dialogue: 0,0:00:28.76,0:00:29.72,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}open it because
+Dialogue: 0,0:00:29.72,0:00:30.68,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}they don't {\c&H5252FF&}trust{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.68,0:00:32.52,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}arriving by 7
+Dialogue: 0,0:00:32.52,0:00:33.40,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}If your {\c&HFFFF00&}AI{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.40,0:00:34.36,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}gets the arrival
+Dialogue: 0,0:00:34.36,0:00:35.00,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}time right
+Dialogue: 0,0:00:35.00,0:00:35.48,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}they stop
+Dialogue: 0,0:00:35.48,0:00:36.30,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}checking
+Dialogue: 0,0:00:36.30,0:00:37.42,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}Or your daily
+Dialogue: 0,0:00:37.42,0:00:38.54,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}stand-up meeting
+Dialogue: 0,0:00:38.54,0:00:39.58,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}It exists because
+Dialogue: 0,0:00:39.58,0:00:40.46,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}nobody can {\c&HFFFF00&}predict{\c&HFFFFFF&}
+Dialogue: 0,0:00:40.46,0:00:41.58,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}the ship date
+Dialogue: 0,0:00:41.58,0:00:42.46,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}All three look
+Dialogue: 0,0:00:42.46,0:00:43.34,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}like success
+Dialogue: 0,0:00:43.34,0:00:44.22,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}high revenue
+Dialogue: 0,0:00:44.22,0:00:45.02,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}high usage
+Dialogue: 0,0:00:45.02,0:00:46.12,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}full attendance
+Dialogue: 0,0:00:46.12,0:00:47.24,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}So nobody {\c&H5252FF&}removes{\c&HFFFFFF&}
+Dialogue: 0,0:00:47.24,0:00:47.80,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}them
+Dialogue: 0,0:00:47.80,0:00:48.28,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}Here is the
+Dialogue: 0,0:00:48.28,0:00:49.08,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&H00D7FF&}test{\c&HFFFFFF&}
+Dialogue: 0,0:00:49.08,0:00:49.64,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}If you knew
+Dialogue: 0,0:00:49.64,0:00:50.36,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}the answer in
+Dialogue: 0,0:00:50.36,0:00:51.00,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}advance
+Dialogue: 0,0:00:51.00,0:00:51.80,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}would this {\c&H00D7FF&}feature{\c&HFFFFFF&}
+Dialogue: 0,0:00:51.80,0:00:52.78,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}still exist?
+Dialogue: 0,0:00:52.78,0:00:53.58,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}If not
+Dialogue: 0,0:00:53.58,0:00:54.14,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}it goes on
+Dialogue: 0,0:00:54.14,0:00:54.78,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}the {\c&H00D7FF&}list{\c&HFFFFFF&}
+Dialogue: 0,0:00:54.78,0:00:55.58,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}You don't {\c&H5252FF&}remove{\c&HFFFFFF&}
+Dialogue: 0,0:00:55.58,0:00:56.22,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}it on launch
+Dialogue: 0,0:00:56.22,0:00:57.02,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}day though
+Dialogue: 0,0:00:57.02,0:00:57.90,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}First check that
+Dialogue: 0,0:00:57.90,0:00:58.62,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}the {\c&HFFFF00&}AI's{\c&HFFFFFF&}
+Dialogue: 0,0:00:58.62,0:00:59.50,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&HFFFF00&}predictions{\c&HFFFFFF&} hold
+Dialogue: 0,0:00:59.50,0:00:59.90,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}up
+Dialogue: 0,0:00:59.90,0:01:00.94,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}Then {\c&H00D7FF&}shrink{\c&HFFFFFF&} it
+Dialogue: 0,0:01:00.94,0:01:02.38,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}as usage falls
+Dialogue: 0,0:01:02.38,0:01:03.34,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}Write that down
+Dialogue: 0,0:01:03.34,0:01:04.14,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}first so the
+Dialogue: 0,0:01:04.14,0:01:05.02,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}falling graph
+Dialogue: 0,0:01:05.02,0:01:05.66,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}counts as the
+Dialogue: 0,0:01:05.66,0:01:06.38,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&H00D7FF&}win{\c&HFFFFFF&}
+Dialogue: 0,0:01:06.38,0:01:07.34,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}Which {\c&H00D7FF&}feature{\c&HFFFFFF&} of
+Dialogue: 0,0:01:07.34,0:01:08.30,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}yours fails that
+Dialogue: 0,0:01:08.30,0:01:08.97,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}{\c&H00D7FF&}test?{\c&HFFFFFF&}
+Dialogue: 0,0:01:09.08,0:01:10.04,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}The blueprint is
+Dialogue: 0,0:01:10.04,0:01:10.84,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}in the {\c&H00D7FF&}vault{\c&HFFFFFF&}
+Dialogue: 0,0:01:10.84,0:01:11.48,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}This is a
+Dialogue: 0,0:01:11.48,0:01:13.02,Cap,,0,0,0,,{\pos(540,1380)\fad(40,0)}product track

@@ -14,6 +14,7 @@ Newest first.
 
 | Part | Reel | The question | Topics | Track | Code |
 |---|---|---|---|---|---|
+| 23 | [Add AI. Remove Features.](parts/23-add-ai-remove-features/) | When you add AI to your product, which features should you remove? | `product` `adoption` | AI Product |  |
 | 22 | [Faster Code. Same Ship Date.](parts/22-faster-code-same-ship-date/) | How would you redesign an engineering team for AI, instead of adding AI to it? | `teams` `adoption` | AI Product |  |
 | 21 | [Deleted. Still in the Prompt.](parts/21-deleted-still-in-the-prompt/) | How would you make a support bot forget a phone number? | `memory` `context` `privacy` | Engineering | ✓ |
 | 20 | [Half the Prompt. Same Wait.](parts/20-half-the-prompt-same-wait/) | How would you take an AI chatbot from 14 seconds to 1? | `inference` `latency` `cost` | Engineering | ✓ |

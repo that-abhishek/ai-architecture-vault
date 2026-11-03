@@ -1,0 +1,57 @@
+{
+  "part": 23,
+  "name": "Add AI. Remove Features.",
+  "slug": "23-add-ai-remove-features",
+  "track": "product",
+  "topics": [
+    "product",
+    "adoption"
+  ],
+  "published": "2026-11-04",
+  "reel_url": null,
+  "question": "When you add AI to your product, which features should you remove?",
+  "problem": "Customers open your tracking screen six times per order and your team reports that as engagement, but they open it because they don't trust \"arriving by 7\". If your AI gets the arrival time right, they stop checking, and your most-used screen looks like it's dying.",
+  "points_heading": "The three rules",
+  "points": [
+    "Ask whether the feature would still exist if you knew the answer in advance. For a tracking screen, the answer is the arrival time.",
+    "Put the feature on the list if it wouldn't, but don't remove it on launch day. For a tracking screen, that means it stays while the AI's arrival times are unproven.",
+    "Check that the predictions hold up, then shrink the feature as usage falls, and decide that in advance so the drop counts as the win. For a tracking screen, that's fewer opens per order."
+  ],
+  "stands_on": {
+    "part": 22,
+    "why": "there a review rule existed because nobody could predict what breaks production; here a whole feature exists because nobody could predict the answer it covers"
+  },
+  "title": "Add AI. Remove Features. Which Features to Remove When You Add AI #shorts",
+  "badge": "PRODUCT",
+  "cover_title": "ADD AI. REMOVE FEATURES.",
+  "end_card": null,
+  "caption": "PRODUCT · When you add AI to your product, which features should you remove?\n\nStart by looking at your most-used one.\n\nCustomers open your order tracking screen six times per order. Your dashboard calls that engagement. It may be doubt: they don't trust \"arriving by 7\". Get the prediction right, and they stop checking.\n\nAirports do the same. You arrive three hours early because traffic or security might go wrong, so they build lounges and shops around your wait. A daily standup can work the same way, when it exists because nobody can predict the ship date.\n\nAll three look like success, so nobody removes them.\n\nThe test for your AI product roadmap:\n\n1. If you knew the answer in advance, would this feature still exist?\n2. If not, put it on the list. Don't remove it on launch day.\n3. Check that the AI's predictions hold up, then shrink the feature as usage falls. Decide this in advance, so falling usage counts as the win.\n\nSave this for your next AI roadmap meeting.\nComment: which feature in your product would fail this test?\n\nBuilt on the \"hidden uncertainty\" idea in Power and Prediction. Blueprint in the open vault, link in bio.\n\n#aiproduct #productmanagement #aistrategy #engineeringmanagement #softwareengineering",
+  "keywords": [
+    "ai product strategy",
+    "ai product roadmap",
+    "which features to remove",
+    "product management ai",
+    "hidden uncertainty",
+    "power and prediction",
+    "system level change",
+    "point solution",
+    "engineering management ai",
+    "ai adoption"
+  ],
+  "experiment": {
+    "id": null,
+    "variable": "Product part with takeaways inside the story instead of three spoken rules; no build-first experiment",
+    "hypothesis": null,
+    "metric": "Average watch time, saves, shares",
+    "baseline": "Part 22",
+    "win": null,
+    "result": null,
+    "decision": null,
+    "notes": "Lab skipped at his call, so the part is in second person and unverified by him. The six opens and three hours are illustrations."
+  },
+  "vault_artifact": null,
+  "sources": "Agrawal, Gans and Goldfarb, Power and Prediction, 'Hidden Uncertainty' key points, p.61. The tracking-screen and standup cases and the removal test are this part's extension of that idea, not the book's claims.",
+  "runtime": "1:13",
+  "alt_text": "Talking-head explainer with animated cards: airport lounges, an order tracking screen and a daily standup each cover a prediction nobody could make. A test asks whether a feature would still exist if you knew the answer in advance, and falling usage counts as the win.",
+  "production_notes": "Attempt 3 of a home recording; false starts and pauses cut; audio fixed from -32.7 to about -14.6 LUFS; captions, cards, sound effects and an original music bed burnt in. Stems and card code in raw/23-add-ai-remove-features/animation/."
+}

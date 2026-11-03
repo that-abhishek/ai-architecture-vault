@@ -1,0 +1,323 @@
+1
+00:00:00,000 --> 00:00:00,880
+When you add
+
+2
+00:00:00,880 --> 00:00:01,600
+<font color="#00FFFF"><b>AI</b></font> to your
+
+3
+00:00:01,600 --> 00:00:02,240
+product
+
+4
+00:00:02,240 --> 00:00:02,960
+which <font color="#FFD700"><b>features</b></font>
+
+5
+00:00:02,960 --> 00:00:04,080
+should you <font color="#FF5252"><b>remove?</b></font>
+
+6
+00:00:04,080 --> 00:00:04,880
+Start with the
+
+7
+00:00:04,880 --> 00:00:06,140
+most used one
+
+8
+00:00:06,140 --> 00:00:07,260
+Take airports for
+
+9
+00:00:07,260 --> 00:00:08,060
+example
+
+10
+00:00:08,060 --> 00:00:08,940
+You arrive three
+
+11
+00:00:08,940 --> 00:00:09,740
+hours early
+
+12
+00:00:09,740 --> 00:00:10,140
+because the
+
+13
+00:00:10,140 --> 00:00:11,020
+<font color="#FF5252"><b>traffic</b></font> might go
+
+14
+00:00:11,020 --> 00:00:12,300
+wrong or <font color="#FF5252"><b>security</b></font>
+
+15
+00:00:12,300 --> 00:00:13,360
+might take long
+
+16
+00:00:13,360 --> 00:00:14,080
+So they build
+
+17
+00:00:14,080 --> 00:00:15,280
+<font color="#00FFFF"><b>lounges</b></font> and <font color="#00FFFF"><b>shops</b></font>
+
+18
+00:00:15,280 --> 00:00:16,720
+around your wait
+
+19
+00:00:16,720 --> 00:00:18,080
+Those <font color="#00FFFF"><b>lounges</b></font> are
+
+20
+00:00:18,080 --> 00:00:18,880
+<font color="#00FFFF"><b>covering</b></font> a
+
+21
+00:00:18,880 --> 00:00:19,920
+<font color="#00FFFF"><b>prediction</b></font> nobody
+
+22
+00:00:19,920 --> 00:00:20,750
+could make
+
+23
+00:00:20,880 --> 00:00:21,920
+Or your tracking
+
+24
+00:00:21,920 --> 00:00:22,640
+screen
+
+25
+00:00:22,640 --> 00:00:23,760
+Customers open it
+
+26
+00:00:23,760 --> 00:00:24,720
+six times per
+
+27
+00:00:24,720 --> 00:00:25,840
+order and your
+
+28
+00:00:25,840 --> 00:00:26,800
+team reports that
+
+29
+00:00:26,800 --> 00:00:28,200
+as an <font color="#FF5252"><b>engagement</b></font>
+
+30
+00:00:28,200 --> 00:00:28,630
+They
+
+31
+00:00:28,760 --> 00:00:29,720
+open it because
+
+32
+00:00:29,720 --> 00:00:30,680
+they don't <font color="#FF5252"><b>trust</b></font>
+
+33
+00:00:30,680 --> 00:00:32,520
+arriving by 7
+
+34
+00:00:32,520 --> 00:00:33,400
+If your <font color="#00FFFF"><b>AI</b></font>
+
+35
+00:00:33,400 --> 00:00:34,360
+gets the arrival
+
+36
+00:00:34,360 --> 00:00:35,000
+time right
+
+37
+00:00:35,000 --> 00:00:35,480
+they stop
+
+38
+00:00:35,480 --> 00:00:36,300
+checking
+
+39
+00:00:36,300 --> 00:00:37,420
+Or your daily
+
+40
+00:00:37,420 --> 00:00:38,540
+stand-up meeting
+
+41
+00:00:38,540 --> 00:00:39,580
+It exists because
+
+42
+00:00:39,580 --> 00:00:40,460
+nobody can <font color="#00FFFF"><b>predict</b></font>
+
+43
+00:00:40,460 --> 00:00:41,580
+the ship date
+
+44
+00:00:41,580 --> 00:00:42,460
+All three look
+
+45
+00:00:42,460 --> 00:00:43,340
+like success
+
+46
+00:00:43,340 --> 00:00:44,220
+high revenue
+
+47
+00:00:44,220 --> 00:00:45,020
+high usage
+
+48
+00:00:45,020 --> 00:00:46,120
+full attendance
+
+49
+00:00:46,120 --> 00:00:47,240
+So nobody <font color="#FF5252"><b>removes</b></font>
+
+50
+00:00:47,240 --> 00:00:47,800
+them
+
+51
+00:00:47,800 --> 00:00:48,280
+Here is the
+
+52
+00:00:48,280 --> 00:00:49,080
+<font color="#FFD700"><b>test</b></font>
+
+53
+00:00:49,080 --> 00:00:49,640
+If you knew
+
+54
+00:00:49,640 --> 00:00:50,360
+the answer in
+
+55
+00:00:50,360 --> 00:00:51,000
+advance
+
+56
+00:00:51,000 --> 00:00:51,800
+would this <font color="#FFD700"><b>feature</b></font>
+
+57
+00:00:51,800 --> 00:00:52,780
+still exist?
+
+58
+00:00:52,780 --> 00:00:53,580
+If not
+
+59
+00:00:53,580 --> 00:00:54,140
+it goes on
+
+60
+00:00:54,140 --> 00:00:54,780
+the <font color="#FFD700"><b>list</b></font>
+
+61
+00:00:54,780 --> 00:00:55,580
+You don't <font color="#FF5252"><b>remove</b></font>
+
+62
+00:00:55,580 --> 00:00:56,220
+it on launch
+
+63
+00:00:56,220 --> 00:00:57,020
+day though
+
+64
+00:00:57,020 --> 00:00:57,900
+First check that
+
+65
+00:00:57,900 --> 00:00:58,620
+the <font color="#00FFFF"><b>AI's</b></font>
+
+66
+00:00:58,620 --> 00:00:59,500
+<font color="#00FFFF"><b>predictions</b></font> hold
+
+67
+00:00:59,500 --> 00:00:59,900
+up
+
+68
+00:00:59,900 --> 00:01:00,940
+Then <font color="#FFD700"><b>shrink</b></font> it
+
+69
+00:01:00,940 --> 00:01:02,380
+as usage falls
+
+70
+00:01:02,380 --> 00:01:03,340
+Write that down
+
+71
+00:01:03,340 --> 00:01:04,140
+first so the
+
+72
+00:01:04,140 --> 00:01:05,020
+falling graph
+
+73
+00:01:05,020 --> 00:01:05,660
+counts as the
+
+74
+00:01:05,660 --> 00:01:06,380
+<font color="#FFD700"><b>win</b></font>
+
+75
+00:01:06,380 --> 00:01:07,340
+Which <font color="#FFD700"><b>feature</b></font> of
+
+76
+00:01:07,340 --> 00:01:08,300
+yours fails that
+
+77
+00:01:08,300 --> 00:01:08,970
+<font color="#FFD700"><b>test?</b></font>
+
+78
+00:01:09,080 --> 00:01:10,040
+The blueprint is
+
+79
+00:01:10,040 --> 00:01:10,840
+in the <font color="#FFD700"><b>vault</b></font>
+
+80
+00:01:10,840 --> 00:01:11,480
+This is a
+
+81
+00:01:11,480 --> 00:01:13,020
+product track
