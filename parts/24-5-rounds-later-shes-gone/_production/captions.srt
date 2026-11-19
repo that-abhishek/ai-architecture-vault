@@ -1,0 +1,315 @@
+1
+00:00:00,160 --> 00:00:01,120
+Your <font color="#00FFFF"><b>AI</b></font> screened
+
+2
+00:00:01,120 --> 00:00:02,480
+500 <font color="#00FFFF"><b>resumes</b></font> in
+
+3
+00:00:02,480 --> 00:00:03,120
+a minute and
+
+4
+00:00:03,120 --> 00:00:04,000
+found your <font color="#FFD700"><b>best</b></font>
+
+5
+00:00:04,000 --> 00:00:04,720
+<font color="#FFD700"><b>candidate</b></font>
+
+6
+00:00:04,720 --> 00:00:05,920
+Five rounds later
+
+7
+00:00:05,920 --> 00:00:06,560
+she <font color="#FF5252"><b>joins</b></font>
+
+8
+00:00:06,560 --> 00:00:07,360
+<font color="#FF5252"><b>someone else</b></font>
+
+9
+00:00:07,360 --> 00:00:08,080
+You add <font color="#00FFFF"><b>AI</b></font>
+
+10
+00:00:08,080 --> 00:00:08,960
+to your hiring
+
+11
+00:00:08,960 --> 00:00:09,840
+<font color="#00FFFF"><b>funnel</b></font> and it
+
+12
+00:00:09,840 --> 00:00:10,960
+puts one back-end
+
+13
+00:00:10,960 --> 00:00:12,160
+engineer at top
+
+14
+00:00:12,160 --> 00:00:13,040
+of the 500
+
+15
+00:00:13,040 --> 00:00:13,840
+<font color="#00FFFF"><b>resume</b></font>
+
+16
+00:00:13,840 --> 00:00:14,400
+She still goes
+
+17
+00:00:14,400 --> 00:00:15,360
+through recruiter
+
+18
+00:00:15,360 --> 00:00:16,320
+two coding rounds
+
+19
+00:00:16,320 --> 00:00:17,440
+system design and
+
+20
+00:00:17,440 --> 00:00:18,240
+the manager
+
+21
+00:00:18,240 --> 00:00:18,880
+That takes three
+
+22
+00:00:18,880 --> 00:00:19,280
+weeks
+
+23
+00:00:19,280 --> 00:00:19,840
+and in week
+
+24
+00:00:19,840 --> 00:00:20,160
+two
+
+25
+00:00:20,160 --> 00:00:21,040
+she <font color="#FF5252"><b>signs another</b></font>
+
+26
+00:00:21,040 --> 00:00:21,600
+<font color="#FF5252"><b>offer</b></font>
+
+27
+00:00:21,600 --> 00:00:22,560
+Nobody chose five
+
+28
+00:00:22,560 --> 00:00:23,120
+rounds because
+
+29
+00:00:23,120 --> 00:00:24,160
+five is good
+
+30
+00:00:24,160 --> 00:00:24,880
+You chose them
+
+31
+00:00:24,880 --> 00:00:25,280
+because you
+
+32
+00:00:25,280 --> 00:00:26,240
+couldn't tell who
+
+33
+00:00:26,240 --> 00:00:26,960
+would do well
+
+34
+00:00:26,960 --> 00:00:27,600
+So you test
+
+35
+00:00:27,600 --> 00:00:28,240
+everyone
+
+36
+00:00:28,240 --> 00:00:29,040
+Now the committee
+
+37
+00:00:29,040 --> 00:00:29,920
+expects a score
+
+38
+00:00:29,920 --> 00:00:30,960
+from each round
+
+39
+00:00:30,960 --> 00:00:31,680
+and the design
+
+40
+00:00:31,680 --> 00:00:32,479
+round sets her
+
+41
+00:00:32,479 --> 00:00:33,200
+level and her
+
+42
+00:00:33,200 --> 00:00:33,680
+pay
+
+43
+00:00:33,680 --> 00:00:34,480
+A better <font color="#00FFFF"><b>model</b></font>
+
+44
+00:00:34,480 --> 00:00:35,200
+would give you
+
+45
+00:00:35,200 --> 00:00:36,080
+the same five
+
+46
+00:00:36,080 --> 00:00:36,560
+rounds
+
+47
+00:00:36,560 --> 00:00:37,040
+So a better
+
+48
+00:00:37,040 --> 00:00:38,240
+<font color="#00FFFF"><b>screening model</b></font> is
+
+49
+00:00:38,240 --> 00:00:39,360
+the <font color="#FF5252"><b>wrong feature</b></font>
+
+50
+00:00:39,360 --> 00:00:39,840
+You build a
+
+51
+00:00:39,840 --> 00:00:40,880
+<font color="#00FFFF"><b>loop</b></font> that changes
+
+52
+00:00:40,880 --> 00:00:41,760
+per candidate
+
+53
+00:00:41,760 --> 00:00:42,160
+where a
+
+54
+00:00:42,160 --> 00:00:43,520
+<font color="#00FFFF"><b>strong signal</b></font> goes
+
+55
+00:00:43,520 --> 00:00:44,640
+straight to system
+
+56
+00:00:44,640 --> 00:00:45,440
+design and the
+
+57
+00:00:45,440 --> 00:00:46,080
+manager
+
+58
+00:00:46,080 --> 00:00:46,880
+Now the committee
+
+59
+00:00:46,880 --> 00:00:48,080
+has <font color="#FF5252"><b>fewer scores</b></font>
+
+60
+00:00:48,080 --> 00:00:48,640
+and every
+
+61
+00:00:48,640 --> 00:00:49,600
+candidate no
+
+62
+00:00:49,600 --> 00:00:50,400
+longer gets the
+
+63
+00:00:50,400 --> 00:00:51,200
+same process
+
+64
+00:00:51,200 --> 00:00:51,920
+Someone has to
+
+65
+00:00:51,920 --> 00:00:52,800
+<font color="#FFD700"><b>accept</b></font> that and
+
+66
+00:00:52,800 --> 00:00:53,200
+it is your
+
+67
+00:00:53,200 --> 00:00:54,240
+<font color="#FFD700"><b>head of hiring</b></font>
+
+68
+00:00:54,240 --> 00:00:55,120
+not your <font color="#00FFFF"><b>model</b></font>
+
+69
+00:00:55,120 --> 00:00:55,600
+team
+
+70
+00:00:55,600 --> 00:00:56,240
+Before you add
+
+71
+00:00:56,240 --> 00:00:56,880
+<font color="#00FFFF"><b>AI</b></font> to a
+
+72
+00:00:56,880 --> 00:00:57,520
+product
+
+73
+00:00:57,520 --> 00:00:58,640
+<font color="#FFD700"><b>ask</b></font> which steps
+
+74
+00:00:58,640 --> 00:01:00,000
+make everyone <font color="#FF5252"><b>wait</b></font>
+
+75
+00:01:00,000 --> 00:01:00,560
+Next on the
+
+76
+00:01:00,560 --> 00:01:01,439
+product track
+
+77
+00:01:01,439 --> 00:01:02,399
+who <font color="#FF5252"><b>loses power</b></font>
+
+78
+00:01:02,399 --> 00:01:03,280
+when those rounds
+
+79
+00:01:03,280 --> 00:01:03,920
+go??

@@ -1,0 +1,104 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins ExtraBold,88,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,6,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.04,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}You waited until
+Dialogue: 0,0:00:01.04,0:00:01.84,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}your {\c&HFFFF00&}AI{\c&HFFFFFF&} was
+Dialogue: 0,0:00:01.84,0:00:02.64,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}accurate enough to
+Dialogue: 0,0:00:02.64,0:00:03.28,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}launch
+Dialogue: 0,0:00:03.28,0:00:04.32,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}Your competitor
+Dialogue: 0,0:00:04.32,0:00:05.44,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}launched {\c&H5252FF&}worse{\c&HFFFFFF&} and
+Dialogue: 0,0:00:05.44,0:00:06.00,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}now they are
+Dialogue: 0,0:00:06.00,0:00:06.88,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}better than you
+Dialogue: 0,0:00:06.88,0:00:07.84,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}Your {\c&HFFFF00&}AI{\c&HFFFFFF&} support
+Dialogue: 0,0:00:07.84,0:00:08.80,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&HFFFF00&}bot{\c&HFFFFFF&} still gets
+Dialogue: 0,0:00:08.80,0:00:09.84,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}too many answers
+Dialogue: 0,0:00:09.84,0:00:10.30,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&H5252FF&}wrong{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.30,0:00:11.02,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}So you hold
+Dialogue: 0,0:00:11.02,0:00:11.82,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}the launch and
+Dialogue: 0,0:00:11.82,0:00:12.78,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}keep testing
+Dialogue: 0,0:00:12.78,0:00:13.82,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}Your competitor
+Dialogue: 0,0:00:13.82,0:00:14.78,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}ships the same
+Dialogue: 0,0:00:14.78,0:00:15.50,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&HFFFF00&}bot{\c&HFFFFFF&} with a
+Dialogue: 0,0:00:15.50,0:00:16.38,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&HFFFF00&}talk to human{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.38,0:00:16.94,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&HFFFF00&}button{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.94,0:00:17.90,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}They take a
+Dialogue: 0,0:00:17.90,0:00:18.86,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}thousand chats a
+Dialogue: 0,0:00:18.86,0:00:19.30,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}day
+Dialogue: 0,0:00:19.30,0:00:20.74,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&H5252FF&}300{\c&HFFFFFF&} go {\c&H5252FF&}wrong{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.74,0:00:21.54,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}and each time
+Dialogue: 0,0:00:21.54,0:00:22.90,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}a human answers
+Dialogue: 0,0:00:22.90,0:00:23.86,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}the {\c&H00D7FF&}right{\c&HFFFFFF&} answer
+Dialogue: 0,0:00:23.86,0:00:24.74,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}is {\c&H00D7FF&}saved{\c&HFFFFFF&} next
+Dialogue: 0,0:00:24.74,0:00:25.38,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}to the {\c&H5252FF&}wrong{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.38,0:00:25.94,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}one
+Dialogue: 0,0:00:25.94,0:00:26.90,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}In a month
+Dialogue: 0,0:00:26.90,0:00:28.34,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}there is {\c&H00D7FF&}9,000{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.34,0:00:29.24,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&H5252FF&}wrong{\c&HFFFFFF&} answers
+Dialogue: 0,0:00:29.24,0:00:30.04,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}Each with its
+Dialogue: 0,0:00:30.04,0:00:31.40,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&H00D7FF&}right{\c&HFFFFFF&} answer on
+Dialogue: 0,0:00:31.40,0:00:32.60,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}the question their
+Dialogue: 0,0:00:32.60,0:00:33.64,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}own customers
+Dialogue: 0,0:00:33.64,0:00:34.36,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}asked
+Dialogue: 0,0:00:34.36,0:00:34.92,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}You still have
+Dialogue: 0,0:00:34.92,0:00:36.12,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}your {\c&HFFFF00&}test set{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.12,0:00:36.72,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}Then
+Dialogue: 0,0:00:36.72,0:00:37.76,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}A better {\c&HFFFF00&}model{\c&HFFFFFF&}
+Dialogue: 0,0:00:37.76,0:00:38.56,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}comes out and
+Dialogue: 0,0:00:38.56,0:00:39.36,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}you both switch
+Dialogue: 0,0:00:39.36,0:00:39.84,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}on the same
+Dialogue: 0,0:00:39.84,0:00:40.32,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}day
+Dialogue: 0,0:00:40.32,0:00:41.28,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}You both improve
+Dialogue: 0,0:00:41.28,0:00:41.92,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}by the same
+Dialogue: 0,0:00:41.92,0:00:42.48,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&HFFFF00&}step{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.48,0:00:43.60,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}The {\c&HFFFF00&}model{\c&HFFFFFF&} is
+Dialogue: 0,0:00:43.60,0:00:44.32,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}the same for
+Dialogue: 0,0:00:44.32,0:00:45.36,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}both of you
+Dialogue: 0,0:00:45.36,0:00:46.72,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}The {\c&H00D7FF&}9,000{\c&HFFFFFF&} are
+Dialogue: 0,0:00:46.72,0:00:47.30,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}not
+Dialogue: 0,0:00:47.30,0:00:48.18,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}So you launch
+Dialogue: 0,0:00:48.18,0:00:48.82,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}where a {\c&H5252FF&}wrong{\c&HFFFFFF&}
+Dialogue: 0,0:00:48.82,0:00:49.70,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}answer is cheap
+Dialogue: 0,0:00:49.70,0:00:50.66,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}to catch behind
+Dialogue: 0,0:00:50.66,0:00:52.10,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}the {\c&HFFFF00&}human button{\c&HFFFFFF&}
+Dialogue: 0,0:00:52.10,0:00:52.90,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}and you {\c&H00D7FF&}save{\c&HFFFFFF&}
+Dialogue: 0,0:00:52.90,0:00:53.78,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}what the human
+Dialogue: 0,0:00:53.78,0:00:54.74,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}said against what
+Dialogue: 0,0:00:54.74,0:00:55.74,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}the {\c&HFFFF00&}bot{\c&HFFFFFF&} said
+Dialogue: 0,0:00:55.74,0:00:57.26,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&H5252FF&}300{\c&HFFFFFF&} customers a
+Dialogue: 0,0:00:57.26,0:00:58.06,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}day now get
+Dialogue: 0,0:00:58.06,0:00:59.02,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}a {\c&H5252FF&}wrong{\c&HFFFFFF&} answer
+Dialogue: 0,0:00:59.02,0:00:59.58,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}first
+Dialogue: 0,0:00:59.58,0:01:00.38,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}Someone has to
+Dialogue: 0,0:01:00.38,0:01:01.42,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&H00D7FF&}accept{\c&HFFFFFF&} that and
+Dialogue: 0,0:01:01.42,0:01:01.90,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}it is your
+Dialogue: 0,0:01:01.90,0:01:03.02,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&H00D7FF&}head of support{\c&HFFFFFF&}
+Dialogue: 0,0:01:03.02,0:01:03.82,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}not your {\c&HFFFF00&}model{\c&HFFFFFF&}
+Dialogue: 0,0:01:03.82,0:01:04.28,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}team
+Dialogue: 0,0:01:04.28,0:01:05.24,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}A {\c&HFFFF00&}handoff{\c&HFFFFFF&} that
+Dialogue: 0,0:01:05.24,0:01:06.04,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}doesn't {\c&H00D7FF&}save{\c&HFFFFFF&} the
+Dialogue: 0,0:01:06.04,0:01:07.80,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}human's answer
+Dialogue: 0,0:01:07.80,0:01:08.84,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}means you launched
+Dialogue: 0,0:01:08.84,0:01:09.48,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&H5252FF&}worse{\c&HFFFFFF&} and
+Dialogue: 0,0:01:09.48,0:01:10.60,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&H5252FF&}learned nothing{\c&HFFFFFF&}
+Dialogue: 0,0:01:10.60,0:01:11.32,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}Before you wait
+Dialogue: 0,0:01:11.32,0:01:11.80,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}for a better
+Dialogue: 0,0:01:11.80,0:01:12.56,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&HFFFF00&}AI{\c&HFFFFFF&}
+Dialogue: 0,0:01:12.56,0:01:13.44,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&H00D7FF&}Ask{\c&HFFFFFF&} what your
+Dialogue: 0,0:01:13.44,0:01:14.48,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&HFFFF00&}launch{\c&HFFFFFF&} would teach
+Dialogue: 0,0:01:14.48,0:01:15.20,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}you that your
+Dialogue: 0,0:01:15.20,0:01:16.48,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&HFFFF00&}test set{\c&HFFFFFF&} can't
+Dialogue: 0,0:01:16.48,0:01:16.88,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}Next
+Dialogue: 0,0:01:16.88,0:01:17.52,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}on the product
+Dialogue: 0,0:01:17.52,0:01:18.00,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}track
+Dialogue: 0,0:01:18.00,0:01:18.80,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}who decides when
+Dialogue: 0,0:01:18.80,0:01:19.52,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}the {\c&HFFFF00&}AI{\c&HFFFFFF&} is
+Dialogue: 0,0:01:19.52,0:01:20.48,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}good enough?

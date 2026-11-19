@@ -1,0 +1,19 @@
+Your AI screened 500 resumes in a minute and found your best candidate.
+Five rounds later, she joined someone else.
+
+You add AI to your hiring funnel, and it puts one backend engineer at the top of 500 resumes.
+She still goes through recruiter, two coding rounds, system design and the manager.
+That takes three weeks, and in week two she signs another offer.
+
+Nobody chose five rounds because five is good.
+You chose them because you couldn't tell who would do well, so you test everyone.
+Now the committee expects a score from each round, and the design round sets her level and her pay.
+A better model would give you the same five rounds.
+
+So a better screening model is the wrong feature.
+You build a loop that changes per candidate, where a strong signal goes straight to system design and the manager.
+Now the committee has fewer scores, and every candidate no longer gets the same process.
+Someone has to accept that, and it is your head of hiring, not your model team.
+
+Before you add AI to a product, ask which step makes everyone wait.
+Next, on the product track: who loses power when those rounds go.

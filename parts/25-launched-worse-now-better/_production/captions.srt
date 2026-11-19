@@ -1,0 +1,367 @@
+1
+00:00:00,000 --> 00:00:01,040
+You waited until
+
+2
+00:00:01,040 --> 00:00:01,840
+your <font color="#00FFFF"><b>AI</b></font> was
+
+3
+00:00:01,840 --> 00:00:02,640
+accurate enough to
+
+4
+00:00:02,640 --> 00:00:03,280
+launch
+
+5
+00:00:03,280 --> 00:00:04,320
+Your competitor
+
+6
+00:00:04,320 --> 00:00:05,440
+launched <font color="#FF5252"><b>worse</b></font> and
+
+7
+00:00:05,440 --> 00:00:06,000
+now they are
+
+8
+00:00:06,000 --> 00:00:06,880
+better than you
+
+9
+00:00:06,880 --> 00:00:07,840
+Your <font color="#00FFFF"><b>AI</b></font> support
+
+10
+00:00:07,840 --> 00:00:08,800
+<font color="#00FFFF"><b>bot</b></font> still gets
+
+11
+00:00:08,800 --> 00:00:09,840
+too many answers
+
+12
+00:00:09,840 --> 00:00:10,300
+<font color="#FF5252"><b>wrong</b></font>
+
+13
+00:00:10,300 --> 00:00:11,020
+So you hold
+
+14
+00:00:11,020 --> 00:00:11,820
+the launch and
+
+15
+00:00:11,820 --> 00:00:12,780
+keep testing
+
+16
+00:00:12,780 --> 00:00:13,820
+Your competitor
+
+17
+00:00:13,820 --> 00:00:14,780
+ships the same
+
+18
+00:00:14,780 --> 00:00:15,500
+<font color="#00FFFF"><b>bot</b></font> with a
+
+19
+00:00:15,500 --> 00:00:16,379
+<font color="#00FFFF"><b>talk to human</b></font>
+
+20
+00:00:16,379 --> 00:00:16,940
+<font color="#00FFFF"><b>button</b></font>
+
+21
+00:00:16,940 --> 00:00:17,900
+They take a
+
+22
+00:00:17,900 --> 00:00:18,860
+thousand chats a
+
+23
+00:00:18,860 --> 00:00:19,300
+day
+
+24
+00:00:19,300 --> 00:00:20,740
+<font color="#FF5252"><b>300</b></font> go <font color="#FF5252"><b>wrong</b></font>
+
+25
+00:00:20,740 --> 00:00:21,540
+and each time
+
+26
+00:00:21,540 --> 00:00:22,900
+a human answers
+
+27
+00:00:22,900 --> 00:00:23,860
+the <font color="#FFD700"><b>right</b></font> answer
+
+28
+00:00:23,860 --> 00:00:24,740
+is <font color="#FFD700"><b>saved</b></font> next
+
+29
+00:00:24,740 --> 00:00:25,380
+to the <font color="#FF5252"><b>wrong</b></font>
+
+30
+00:00:25,380 --> 00:00:25,940
+one
+
+31
+00:00:25,940 --> 00:00:26,900
+In a month
+
+32
+00:00:26,900 --> 00:00:28,340
+there is <font color="#FFD700"><b>9,000</b></font>
+
+33
+00:00:28,340 --> 00:00:29,240
+<font color="#FF5252"><b>wrong</b></font> answers
+
+34
+00:00:29,240 --> 00:00:30,040
+Each with its
+
+35
+00:00:30,040 --> 00:00:31,400
+<font color="#FFD700"><b>right</b></font> answer on
+
+36
+00:00:31,400 --> 00:00:32,600
+the question their
+
+37
+00:00:32,600 --> 00:00:33,640
+own customers
+
+38
+00:00:33,640 --> 00:00:34,360
+asked
+
+39
+00:00:34,360 --> 00:00:34,920
+You still have
+
+40
+00:00:34,920 --> 00:00:36,120
+your <font color="#00FFFF"><b>test set</b></font>
+
+41
+00:00:36,120 --> 00:00:36,720
+Then
+
+42
+00:00:36,720 --> 00:00:37,760
+A better <font color="#00FFFF"><b>model</b></font>
+
+43
+00:00:37,760 --> 00:00:38,560
+comes out and
+
+44
+00:00:38,560 --> 00:00:39,360
+you both switch
+
+45
+00:00:39,360 --> 00:00:39,840
+on the same
+
+46
+00:00:39,840 --> 00:00:40,320
+day
+
+47
+00:00:40,320 --> 00:00:41,280
+You both improve
+
+48
+00:00:41,280 --> 00:00:41,920
+by the same
+
+49
+00:00:41,920 --> 00:00:42,480
+<font color="#00FFFF"><b>step</b></font>
+
+50
+00:00:42,480 --> 00:00:43,600
+The <font color="#00FFFF"><b>model</b></font> is
+
+51
+00:00:43,600 --> 00:00:44,320
+the same for
+
+52
+00:00:44,320 --> 00:00:45,360
+both of you
+
+53
+00:00:45,360 --> 00:00:46,720
+The <font color="#FFD700"><b>9,000</b></font> are
+
+54
+00:00:46,720 --> 00:00:47,300
+not
+
+55
+00:00:47,300 --> 00:00:48,180
+So you launch
+
+56
+00:00:48,180 --> 00:00:48,820
+where a <font color="#FF5252"><b>wrong</b></font>
+
+57
+00:00:48,820 --> 00:00:49,700
+answer is cheap
+
+58
+00:00:49,700 --> 00:00:50,660
+to catch behind
+
+59
+00:00:50,660 --> 00:00:52,100
+the <font color="#00FFFF"><b>human button</b></font>
+
+60
+00:00:52,100 --> 00:00:52,900
+and you <font color="#FFD700"><b>save</b></font>
+
+61
+00:00:52,900 --> 00:00:53,780
+what the human
+
+62
+00:00:53,780 --> 00:00:54,740
+said against what
+
+63
+00:00:54,740 --> 00:00:55,740
+the <font color="#00FFFF"><b>bot</b></font> said
+
+64
+00:00:55,740 --> 00:00:57,260
+<font color="#FF5252"><b>300</b></font> customers a
+
+65
+00:00:57,260 --> 00:00:58,060
+day now get
+
+66
+00:00:58,060 --> 00:00:59,020
+a <font color="#FF5252"><b>wrong</b></font> answer
+
+67
+00:00:59,020 --> 00:00:59,580
+first
+
+68
+00:00:59,580 --> 00:01:00,380
+Someone has to
+
+69
+00:01:00,380 --> 00:01:01,420
+<font color="#FFD700"><b>accept</b></font> that and
+
+70
+00:01:01,420 --> 00:01:01,899
+it is your
+
+71
+00:01:01,899 --> 00:01:03,020
+<font color="#FFD700"><b>head of support</b></font>
+
+72
+00:01:03,020 --> 00:01:03,820
+not your <font color="#00FFFF"><b>model</b></font>
+
+73
+00:01:03,820 --> 00:01:04,280
+team
+
+74
+00:01:04,280 --> 00:01:05,239
+A <font color="#00FFFF"><b>handoff</b></font> that
+
+75
+00:01:05,239 --> 00:01:06,040
+doesn't <font color="#FFD700"><b>save</b></font> the
+
+76
+00:01:06,040 --> 00:01:07,799
+human's answer
+
+77
+00:01:07,799 --> 00:01:08,840
+means you launched
+
+78
+00:01:08,840 --> 00:01:09,480
+<font color="#FF5252"><b>worse</b></font> and
+
+79
+00:01:09,480 --> 00:01:10,599
+<font color="#FF5252"><b>learned nothing</b></font>
+
+80
+00:01:10,599 --> 00:01:11,319
+Before you wait
+
+81
+00:01:11,319 --> 00:01:11,799
+for a better
+
+82
+00:01:11,799 --> 00:01:12,560
+<font color="#00FFFF"><b>AI</b></font>
+
+83
+00:01:12,560 --> 00:01:13,439
+<font color="#FFD700"><b>Ask</b></font> what your
+
+84
+00:01:13,439 --> 00:01:14,480
+<font color="#00FFFF"><b>launch</b></font> would teach
+
+85
+00:01:14,480 --> 00:01:15,200
+you that your
+
+86
+00:01:15,200 --> 00:01:16,480
+<font color="#00FFFF"><b>test set</b></font> can't
+
+87
+00:01:16,480 --> 00:01:16,879
+Next
+
+88
+00:01:16,879 --> 00:01:17,519
+on the product
+
+89
+00:01:17,519 --> 00:01:18,000
+track
+
+90
+00:01:18,000 --> 00:01:18,799
+who decides when
+
+91
+00:01:18,799 --> 00:01:19,519
+the <font color="#00FFFF"><b>AI</b></font> is
+
+92
+00:01:19,519 --> 00:01:20,480
+good enough?

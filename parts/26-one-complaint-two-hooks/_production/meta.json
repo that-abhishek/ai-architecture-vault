@@ -1,0 +1,56 @@
+{
+  "part": 26,
+  "name": "One Complaint. Two Hooks.",
+  "slug": "26-one-complaint-two-hooks",
+  "track": "product",
+  "topics": [
+    "product",
+    "user research"
+  ],
+  "published": "2026-11-20",
+  "reel_url": null,
+  "question": "How would you design an app that stops people opening their feed, if half of them never choose to?",
+  "problem": "Two of five people I interviewed end up on their phone, and my plan for both was one screen at the moment the app opens. One opens his feed when he gets bored ten minutes into a course, so the screen catches him; the other decided when his phone buzzed, so the screen is late.",
+  "points_heading": "The three rules",
+  "points": [
+    "Write down the user's first action before you design the intercept. For boredom, that's opening the feed.",
+    "Put the hook where the trigger enters, not where the behaviour shows. For a buzz, that's the notification, not the app.",
+    "Ask only for the permission that moment needs. For a buzz, that's notification access, not the whole usage history."
+  ],
+  "code": {
+    "file": "experiment/README.md",
+    "run": null,
+    "what": "An anonymised write-up of the two conversations the reel uses: what each person keeps doing, where the trigger starts, and what they had already tried."
+  },
+  "stands_on": null,
+  "title": "One Complaint. Two Hooks. Why One Intercept Misses Half Your Users #shorts",
+  "badge": "PRODUCT",
+  "cover_title": "ONE COMPLAINT. TWO HOOKS.",
+  "end_card": null,
+  "caption": "Product track | How would you design an app that stops people opening their feed, if half of them never choose to?\n\nI asked five people what they keep doing and want to stop. Two of them end up on their phone, and I had one plan for both: a screen at the moment the app opens.\n\nThe first gets bored ten minutes into a course and opens his feed. The screen catches him.\n\nThe second never chose to open anything. His phone buzzed and he decided right there. By the time the app opens, my screen is late.\n\nOne complaint, two different systems:\n\n1. Write down the user's first action before you design the intercept. For boredom, that's opening the feed.\n2. Put the hook where the trigger enters, not where the behaviour shows. For a buzz, that's the notification, not the app.\n3. Ask only for the permission that moment needs. For a buzz, that's notification access, not the whole usage history.\n\nThe second person had never installed a phone-detox app at all. He was afraid his data would leak. So each hook also costs trust.\n\nFive conversations is not a market. It was enough to split one use case into two.\n\nSave this before your next user interview.\nComment: bored or buzzed, which one gets you?\n\nNotes are in the open vault, link in bio.\n\n#productmanagement #userresearch #productdesign #softwareengineering #buildinpublic",
+  "keywords": [
+    "user interviews",
+    "mom test",
+    "product discovery",
+    "phone overuse",
+    "notification design",
+    "app permissions",
+    "trigger design",
+    "product track"
+  ],
+  "experiment": {
+    "id": null,
+    "variable": "Build-first experiment is user interviews instead of code: five street conversations, first-person throughout",
+    "hypothesis": null,
+    "metric": "Average watch time, saves, shares",
+    "baseline": "Part 25",
+    "win": null,
+    "result": null,
+    "decision": null,
+    "notes": "Verified by him: five conversations, 16 to 18 Nov 2026. Spoken numbers five, two, ten minutes. On camera he said \"not the whole history\" for \"not the whole usage history\"."
+  },
+  "sources": "Five street conversations run by the author, 16 to 18 Nov 2026, Bangalore. Interview method: Rob Fitzpatrick, The Mom Test.",
+  "runtime": "1:29",
+  "alt_text": "Talking-head explainer with full-screen board animations: of five people interviewed, two end up on their phone. One opens his feed when bored ten minutes into a course, so a screen at app-open catches him; the other decided when his phone buzzed, so the same screen is too late. The trigger starts inside for one and outside for the other, so one complaint needs two hooks, each with its own permission, and the second person never installed a phone-detox app because he feared a data leak.",
+  "production_notes": "Take 3 of a home recording (teleprompter-2.txt.mp4, 268 to 369 s); one restart cut (\"The app hook needs usage,\") and pauses tightened, 101 s down to 89 s; audio fixed from -23.2 to -13.9 LUFS with presence lift, light denoise and gate; light denoise, grade and sharpen; captions, three full-screen boards, four top cards, sound effects and a synthesised music bed (96 bpm, A minor) burnt in. Stems, word timings and code in raw/26-one-complaint-two-hooks/animation/. The canvas is built from the reel's three boards."
+}

@@ -1,0 +1,57 @@
+{
+  "part": 25,
+  "name": "Launched Worse. Now Better.",
+  "slug": "25-launched-worse-now-better",
+  "track": "product",
+  "topics": [
+    "product",
+    "adoption"
+  ],
+  "published": "2026-11-11",
+  "reel_url": null,
+  "question": "Why does the AI that launched worse end up better than the one that waited?",
+  "problem": "You hold your AI support bot back until it stops getting answers wrong. Your competitor ships the same bot with a talk-to-a-human button, and of a thousand chats a day, three hundred go to a human who answers them, so a month later they have nine thousand corrections and you have your test set.",
+  "points_heading": "The three rules",
+  "points": [
+    "Launch where a wrong answer is cheap to catch. For a support bot, that's behind a talk-to-a-human button.",
+    "Save what the human said against what the AI said, every time. For a support bot, that's nine thousand corrections a month a new model can't give you.",
+    "Decide who accepts the wrong first answers. For a support bot, that's three hundred customers a day, and the call belongs to the head of support, not the model team."
+  ],
+  "stands_on": {
+    "part": 23,
+    "why": "there a feature existed because nobody could predict the answer it covers; here the prediction only gets better once real customers see the wrong ones"
+  },
+  "title": "Launched Worse. Now Better. Why the AI That Ships First Wins #shorts",
+  "badge": "PRODUCT",
+  "cover_title": "LAUNCHED WORSE. NOW BETTER.",
+  "end_card": null,
+  "caption": "Product track | You waited until your AI was accurate enough to launch. Your competitor launched worse, and now they're better than you.\n\nMost teams hold an AI feature back until it stops getting answers wrong, and keep testing it against the same test set.\n\nYour competitor ships the same bot with a talk-to-a-human button. Out of a thousand chats a day, three hundred go wrong. Each time, a human answers and the right answer is saved next to the wrong one. In a month that's nine thousand corrections, on questions their own customers asked.\n\nThen a better model comes out. You both switch on the same day, and you both improve by the same step. The model is the same for both of you. The nine thousand corrections are only theirs.\n\nSo launch where a wrong answer is cheap to catch, and save what the human said against what the bot said. Three hundred customers a day will get a wrong first answer. Someone has to accept that, and it's your head of support, not your model team.\n\nBefore you wait for a better AI, ask: what would your launch teach you that your test set can't?\n\nSave this for your next AI launch review.\nComment: what's the cheapest place in your product for an AI to be wrong?\n\nBuilt on the \"Power\" chapters of Power and Prediction. Blueprint in the open vault, link in bio.\n\n#aiproduct #aistrategy #productmanagement #engineeringmanagement #softwareengineering",
+  "keywords": [
+    "ai product strategy",
+    "ai launch",
+    "ai support bot",
+    "human in the loop",
+    "feedback loop",
+    "data moat",
+    "power and prediction",
+    "ai product roadmap",
+    "engineering management ai",
+    "ship ai early"
+  ],
+  "experiment": {
+    "id": null,
+    "variable": "Full-screen board animations for most of the explanation, face shots between; new music bed; no build-first experiment",
+    "hypothesis": null,
+    "metric": "Average watch time, saves, shares",
+    "baseline": "Part 24",
+    "win": null,
+    "result": null,
+    "decision": null,
+    "notes": "Experiment skipped, so the part is in second person and unverified by him. The thousand chats, three hundred wrong and nine thousand in a month are illustrations."
+  },
+  "vault_artifact": null,
+  "sources": "Agrawal, Gans and Goldfarb, Power and Prediction, Part 4 (chapters 10 to 12, \"Power\"). The support-bot case and the point that a model upgrade lifts both sides equally while the corrections stay with whoever launched are this part's extension of those ideas, not the book's claims.",
+  "runtime": "1:22",
+  "alt_text": "Talking-head explainer with full-screen board animations: you hold your AI support bot back while a competitor ships the same bot with a talk-to-a-human button; 300 of 1,000 daily chats go wrong and each human answer is saved next to the bot's, giving them 9,000 corrections in a month. A new model lifts both bots by the same step, so the corrections are the difference, and accepting the wrong first answers is the head of support's call.",
+  "production_notes": "Take 3 of a home recording; silences, restarts and stumbles cut; audio fixed from -30.1 to -14.0 LUFS; light denoise, grade and sharpen; captions, full-screen boards, top cards, sound effects and a new synthesised music bed (100 bpm, D minor) burnt in. The canvas is built from the reel's boards. Stems and code in raw/25-launched-worse-now-better/animation/."
+}

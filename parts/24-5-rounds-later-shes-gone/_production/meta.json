@@ -1,0 +1,57 @@
+{
+  "part": 24,
+  "name": "5 Rounds Later. She's Gone.",
+  "slug": "24-5-rounds-later-shes-gone",
+  "track": "product",
+  "topics": [
+    "product",
+    "adoption"
+  ],
+  "published": "2026-11-06",
+  "reel_url": null,
+  "question": "Why doesn't better AI screening stop you losing your best candidate?",
+  "problem": "Your AI screens 500 resumes in a minute and puts one backend engineer at the top. She still goes through five rounds over three weeks, and in week two she signs another offer.",
+  "points_heading": "What to take from it",
+  "points": [
+    "Before you add AI to a product, ask which step makes everyone wait. For hiring, that's five rounds for every candidate.",
+    "Look at what depends on that step before you change it. For hiring, the committee expects a score from each round, and the design round sets level and pay.",
+    "Decide who accepts the trade-off of changing it. For hiring, a shorter loop means fewer scores and a different process per candidate, and that call belongs to the head of hiring, not the model team."
+  ],
+  "stands_on": {
+    "part": 23,
+    "why": "there a feature existed because nobody could predict the answer it covers; here a whole interview process exists because nobody could predict who would do well"
+  },
+  "title": "5 Rounds Later. She's Gone. Why Better AI Doesn't Fix Hiring #shorts",
+  "badge": "PRODUCT",
+  "cover_title": "5 ROUNDS LATER. SHE'S GONE.",
+  "end_card": null,
+  "caption": "Product track | AI found your best candidate. Five rounds later, she joined someone else.\n\nMost teams add AI to hiring by making resume screening faster. But the candidate still sits through the same interview process, and a good one may sign another offer before it ends.\n\nA better model won't fix that if the process never asks it anything. Five rounds exist because you couldn't tell who would do well, so you test everyone. The committee's scores, her level and her pay can all end up depending on those rounds.\n\nThe bigger AI product question is what the loop should look like now. If a strong signal can shorten it, the committee gets fewer scores and candidates no longer get the same process. Someone has to accept that trade-off, and it isn't your model team.\n\nBefore you add AI to any product, ask: which step makes everyone wait?\n\nSave this for your next AI roadmap meeting.\nComment: which round in your hiring loop would you cut first?\n\nBuilt on the \"rules are glue\" idea in Power and Prediction. Blueprint in the open vault, link in bio.\n\n#aiproduct #aihiring #productmanagement #engineeringmanagement #softwareengineering",
+  "keywords": [
+    "ai hiring",
+    "ai resume screening",
+    "ai product strategy",
+    "ai product roadmap",
+    "interview process",
+    "hiring loop",
+    "power and prediction",
+    "rules are glue",
+    "system level change",
+    "engineering management ai"
+  ],
+  "experiment": {
+    "id": null,
+    "variable": "Hook names the failure on frame one; product takeaways inside the story; no build-first experiment",
+    "hypothesis": null,
+    "metric": "Average watch time, saves, shares",
+    "baseline": "Part 23",
+    "win": null,
+    "result": null,
+    "decision": null,
+    "notes": "Experiment skipped at his call, so the part is in second person and unverified by him. The 500 resumes, one minute, five rounds and three weeks are illustrations."
+  },
+  "vault_artifact": null,
+  "sources": "Agrawal, Gans and Goldfarb, Power and Prediction, chapters 7 to 9 (glued versus oiled systems, the system mindset). The hiring case and the per-candidate loop are this part's extension of those ideas, not the book's claims.",
+  "runtime": "1:04",
+  "alt_text": "Talking-head explainer with animated cards: AI picks one candidate from 500 resumes, she still goes through five interview rounds and signs another offer in week two. A better model leaves the five rounds unchanged, and shortening the loop for strong candidates is a trade-off the head of hiring has to accept.",
+  "production_notes": "Take 3 of a home recording; silences and retakes cut; audio fixed from -22.4 to about -14.3 LUFS; captions, cards, sound effects and an original music bed burnt in. The canvas is built from the reel's animated cards. Stems and card code in raw/24-5-rounds-later-shes-gone/animation/."
+}

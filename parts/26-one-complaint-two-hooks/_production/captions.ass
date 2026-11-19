@@ -1,0 +1,115 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins ExtraBold,88,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,6,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.24,0:00:00.80,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}How would you
+Dialogue: 0,0:00:00.80,0:00:01.76,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}design an app
+Dialogue: 0,0:00:01.76,0:00:03.04,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}that stops people
+Dialogue: 0,0:00:03.04,0:00:04.08,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}from opening their
+Dialogue: 0,0:00:04.08,0:00:05.20,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&HFFFF00&}feed{\c&HFFFFFF&} if half
+Dialogue: 0,0:00:05.20,0:00:06.00,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}of them {\c&H5252FF&}never{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.00,0:00:06.80,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}choose to?
+Dialogue: 0,0:00:06.80,0:00:07.68,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}I asked five
+Dialogue: 0,0:00:07.68,0:00:08.50,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}people
+Dialogue: 0,0:00:08.50,0:00:09.22,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}What they keep
+Dialogue: 0,0:00:09.22,0:00:10.10,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}doing and want
+Dialogue: 0,0:00:10.10,0:00:10.82,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}to stop
+Dialogue: 0,0:00:10.82,0:00:11.62,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}Two of them
+Dialogue: 0,0:00:11.62,0:00:12.42,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}end up on
+Dialogue: 0,0:00:12.42,0:00:13.22,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}their phone
+Dialogue: 0,0:00:13.22,0:00:14.26,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}My plan was
+Dialogue: 0,0:00:14.26,0:00:15.46,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}one {\c&HFFFF00&}screen{\c&HFFFFFF&} at
+Dialogue: 0,0:00:15.46,0:00:16.26,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}the moment the
+Dialogue: 0,0:00:16.26,0:00:17.30,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}app opens
+Dialogue: 0,0:00:17.30,0:00:18.42,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}One gets {\c&H5252FF&}bored{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.42,0:00:19.22,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}ten minutes into
+Dialogue: 0,0:00:19.22,0:00:20.27,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}a course and
+Dialogue: 0,0:00:20.27,0:00:21.55,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}opens his {\c&HFFFF00&}feed{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.55,0:00:22.60,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}The {\c&HFFFF00&}screen{\c&HFFFFFF&} catches
+Dialogue: 0,0:00:22.60,0:00:22.99,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}him
+Dialogue: 0,0:00:22.99,0:00:24.51,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}The other decided
+Dialogue: 0,0:00:24.51,0:00:25.32,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}when his phone
+Dialogue: 0,0:00:25.32,0:00:25.95,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&H5252FF&}buzzed{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.95,0:00:26.84,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}so my {\c&HFFFF00&}screen{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.84,0:00:27.63,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}is {\c&H5252FF&}late{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.63,0:00:28.43,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&H00D7FF&}Rule one{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.43,0:00:29.31,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&H00D7FF&}Write down{\c&HFFFFFF&} the
+Dialogue: 0,0:00:29.31,0:00:29.95,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}user's
+Dialogue: 0,0:00:29.95,0:00:30.91,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&H00D7FF&}first action{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.91,0:00:31.71,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}before you design
+Dialogue: 0,0:00:31.71,0:00:32.51,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}the {\c&HFFFF00&}intercept{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.51,0:00:33.63,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}For a boredom
+Dialogue: 0,0:00:33.63,0:00:34.75,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}that's opening the
+Dialogue: 0,0:00:34.75,0:00:35.39,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&HFFFF00&}feed{\c&HFFFFFF&}
+Dialogue: 0,0:00:35.39,0:00:36.91,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}Sort every {\c&HFFFF00&}trigger{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.91,0:00:37.63,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}by where it
+Dialogue: 0,0:00:37.63,0:00:38.22,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}starts
+Dialogue: 0,0:00:38.22,0:00:39.34,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}Boredom starts
+Dialogue: 0,0:00:39.34,0:00:40.37,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}inside him so
+Dialogue: 0,0:00:40.37,0:00:41.33,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}the {\c&HFFFF00&}hook{\c&HFFFFFF&} sits
+Dialogue: 0,0:00:41.33,0:00:42.05,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}on the app
+Dialogue: 0,0:00:42.05,0:00:42.70,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}opening
+Dialogue: 0,0:00:42.70,0:00:43.81,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}A buzz starts
+Dialogue: 0,0:00:43.81,0:00:44.61,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}outside
+Dialogue: 0,0:00:44.61,0:00:45.41,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}so the {\c&HFFFF00&}hook{\c&HFFFFFF&}
+Dialogue: 0,0:00:45.41,0:00:45.97,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}catches the
+Dialogue: 0,0:00:45.97,0:00:47.25,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&HFFFF00&}notification{\c&HFFFFFF&} and
+Dialogue: 0,0:00:47.25,0:00:47.98,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}holds it for
+Dialogue: 0,0:00:47.98,0:00:48.49,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}later
+Dialogue: 0,0:00:48.49,0:00:49.69,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}One complaint
+Dialogue: 0,0:00:49.69,0:00:50.97,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}needs {\c&H00D7FF&}two{\c&HFFFFFF&} {\c&HFFFF00&}hooks{\c&HFFFFFF&}
+Dialogue: 0,0:00:50.97,0:00:51.85,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&H00D7FF&}Rule two{\c&HFFFFFF&}
+Dialogue: 0,0:00:51.85,0:00:52.57,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&H00D7FF&}put{\c&HFFFFFF&} the {\c&HFFFF00&}hook{\c&HFFFFFF&}
+Dialogue: 0,0:00:52.57,0:00:53.37,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}where the {\c&HFFFF00&}trigger{\c&HFFFFFF&}
+Dialogue: 0,0:00:53.37,0:00:54.09,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}enters
+Dialogue: 0,0:00:54.09,0:00:54.73,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}not where the
+Dialogue: 0,0:00:54.73,0:00:55.93,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}behaviour shows
+Dialogue: 0,0:00:55.93,0:00:56.81,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}For a buzz
+Dialogue: 0,0:00:56.81,0:00:57.29,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}that's the
+Dialogue: 0,0:00:57.29,0:00:58.37,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&HFFFF00&}notification{\c&HFFFFFF&}
+Dialogue: 0,0:00:58.37,0:00:59.17,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}not the app
+Dialogue: 0,0:00:59.17,0:01:00.13,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}Each {\c&HFFFF00&}hook{\c&HFFFFFF&} needs
+Dialogue: 0,0:01:00.13,0:01:01.49,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}its own {\c&HFFFF00&}permission{\c&HFFFFFF&}
+Dialogue: 0,0:01:01.49,0:01:02.53,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}The app {\c&HFFFF00&}hook{\c&HFFFFFF&}
+Dialogue: 0,0:01:02.53,0:01:03.89,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}needs {\c&HFFFF00&}usage access{\c&HFFFFFF&}
+Dialogue: 0,0:01:03.89,0:01:04.05,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}the
+Dialogue: 0,0:01:04.05,0:01:05.09,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&HFFFF00&}notification hook{\c&HFFFFFF&}
+Dialogue: 0,0:01:05.09,0:01:05.33,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}needs
+Dialogue: 0,0:01:05.33,0:01:06.05,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&HFFFF00&}notification{\c&HFFFFFF&}
+Dialogue: 0,0:01:06.05,0:01:06.72,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&HFFFF00&}access{\c&HFFFFFF&}
+Dialogue: 0,0:01:06.72,0:01:07.93,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}The second person
+Dialogue: 0,0:01:08.15,0:01:09.27,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&H5252FF&}never{\c&HFFFFFF&} installed a
+Dialogue: 0,0:01:09.27,0:01:10.55,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}phone detox app
+Dialogue: 0,0:01:10.55,0:01:11.35,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}at all
+Dialogue: 0,0:01:11.35,0:01:12.16,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}He was {\c&H5252FF&}afraid{\c&HFFFFFF&}
+Dialogue: 0,0:01:12.16,0:01:12.95,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}his data would
+Dialogue: 0,0:01:12.95,0:01:13.43,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&H5252FF&}leak{\c&HFFFFFF&}
+Dialogue: 0,0:01:13.43,0:01:14.31,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&H00D7FF&}Rule three{\c&HFFFFFF&}
+Dialogue: 0,0:01:14.31,0:01:15.11,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&H00D7FF&}ask only{\c&HFFFFFF&} for
+Dialogue: 0,0:01:15.11,0:01:15.99,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}the {\c&HFFFF00&}permissions{\c&HFFFFFF&}
+Dialogue: 0,0:01:15.99,0:01:17.17,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}the moment needs
+Dialogue: 0,0:01:17.17,0:01:18.12,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}For a buzz
+Dialogue: 0,0:01:18.12,0:01:18.44,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}that's
+Dialogue: 0,0:01:18.44,0:01:19.17,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&HFFFF00&}notification{\c&HFFFFFF&}
+Dialogue: 0,0:01:19.17,0:01:19.89,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&HFFFF00&}access{\c&HFFFFFF&}
+Dialogue: 0,0:01:19.89,0:01:20.52,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}not the whole
+Dialogue: 0,0:01:20.52,0:01:21.08,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}history
+Dialogue: 0,0:01:21.08,0:01:22.20,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}Five conversations
+Dialogue: 0,0:01:22.20,0:01:22.76,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}is not a
+Dialogue: 0,0:01:22.76,0:01:23.40,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}market
+Dialogue: 0,0:01:23.40,0:01:24.20,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}but it split
+Dialogue: 0,0:01:24.20,0:01:25.17,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}one use case
+Dialogue: 0,0:01:25.17,0:01:25.92,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}into two
+Dialogue: 0,0:01:25.92,0:01:26.26,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}This
+Dialogue: 0,0:01:26.48,0:01:27.20,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}is a product
+Dialogue: 0,0:01:27.20,0:01:27.92,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}track and the
+Dialogue: 0,0:01:27.92,0:01:28.56,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}notes are in
+Dialogue: 0,0:01:28.56,0:01:29.76,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}the {\c&H00D7FF&}open vault{\c&HFFFFFF&}

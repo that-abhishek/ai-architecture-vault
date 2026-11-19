@@ -1,0 +1,411 @@
+1
+00:00:00,240 --> 00:00:00,800
+How would you
+
+2
+00:00:00,800 --> 00:00:01,760
+design an app
+
+3
+00:00:01,760 --> 00:00:03,040
+that stops people
+
+4
+00:00:03,040 --> 00:00:04,080
+from opening their
+
+5
+00:00:04,080 --> 00:00:05,200
+<font color="#00FFFF"><b>feed</b></font> if half
+
+6
+00:00:05,200 --> 00:00:06,000
+of them <font color="#FF5252"><b>never</b></font>
+
+7
+00:00:06,000 --> 00:00:06,800
+choose to?
+
+8
+00:00:06,800 --> 00:00:07,680
+I asked five
+
+9
+00:00:07,680 --> 00:00:08,500
+people
+
+10
+00:00:08,500 --> 00:00:09,220
+What they keep
+
+11
+00:00:09,220 --> 00:00:10,100
+doing and want
+
+12
+00:00:10,100 --> 00:00:10,820
+to stop
+
+13
+00:00:10,820 --> 00:00:11,620
+Two of them
+
+14
+00:00:11,620 --> 00:00:12,420
+end up on
+
+15
+00:00:12,420 --> 00:00:13,220
+their phone
+
+16
+00:00:13,220 --> 00:00:14,260
+My plan was
+
+17
+00:00:14,260 --> 00:00:15,460
+one <font color="#00FFFF"><b>screen</b></font> at
+
+18
+00:00:15,460 --> 00:00:16,260
+the moment the
+
+19
+00:00:16,260 --> 00:00:17,300
+app opens
+
+20
+00:00:17,300 --> 00:00:18,420
+One gets <font color="#FF5252"><b>bored</b></font>
+
+21
+00:00:18,420 --> 00:00:19,220
+ten minutes into
+
+22
+00:00:19,220 --> 00:00:20,270
+a course and
+
+23
+00:00:20,270 --> 00:00:21,550
+opens his <font color="#00FFFF"><b>feed</b></font>
+
+24
+00:00:21,550 --> 00:00:22,600
+The <font color="#00FFFF"><b>screen</b></font> catches
+
+25
+00:00:22,600 --> 00:00:22,990
+him
+
+26
+00:00:22,990 --> 00:00:24,510
+The other decided
+
+27
+00:00:24,510 --> 00:00:25,320
+when his phone
+
+28
+00:00:25,320 --> 00:00:25,950
+<font color="#FF5252"><b>buzzed</b></font>
+
+29
+00:00:25,950 --> 00:00:26,840
+so my <font color="#00FFFF"><b>screen</b></font>
+
+30
+00:00:26,840 --> 00:00:27,630
+is <font color="#FF5252"><b>late</b></font>
+
+31
+00:00:27,630 --> 00:00:28,430
+<font color="#FFD700"><b>Rule one</b></font>
+
+32
+00:00:28,430 --> 00:00:29,310
+<font color="#FFD700"><b>Write down</b></font> the
+
+33
+00:00:29,310 --> 00:00:29,950
+user's
+
+34
+00:00:29,950 --> 00:00:30,910
+<font color="#FFD700"><b>first action</b></font>
+
+35
+00:00:30,910 --> 00:00:31,710
+before you design
+
+36
+00:00:31,710 --> 00:00:32,510
+the <font color="#00FFFF"><b>intercept</b></font>
+
+37
+00:00:32,510 --> 00:00:33,630
+For a boredom
+
+38
+00:00:33,630 --> 00:00:34,750
+that's opening the
+
+39
+00:00:34,750 --> 00:00:35,390
+<font color="#00FFFF"><b>feed</b></font>
+
+40
+00:00:35,390 --> 00:00:36,910
+Sort every <font color="#00FFFF"><b>trigger</b></font>
+
+41
+00:00:36,910 --> 00:00:37,630
+by where it
+
+42
+00:00:37,630 --> 00:00:38,220
+starts
+
+43
+00:00:38,220 --> 00:00:39,340
+Boredom starts
+
+44
+00:00:39,340 --> 00:00:40,370
+inside him so
+
+45
+00:00:40,370 --> 00:00:41,330
+the <font color="#00FFFF"><b>hook</b></font> sits
+
+46
+00:00:41,330 --> 00:00:42,050
+on the app
+
+47
+00:00:42,050 --> 00:00:42,700
+opening
+
+48
+00:00:42,700 --> 00:00:43,810
+A buzz starts
+
+49
+00:00:43,810 --> 00:00:44,610
+outside
+
+50
+00:00:44,610 --> 00:00:45,410
+so the <font color="#00FFFF"><b>hook</b></font>
+
+51
+00:00:45,410 --> 00:00:45,970
+catches the
+
+52
+00:00:45,970 --> 00:00:47,250
+<font color="#00FFFF"><b>notification</b></font> and
+
+53
+00:00:47,250 --> 00:00:47,980
+holds it for
+
+54
+00:00:47,980 --> 00:00:48,490
+later
+
+55
+00:00:48,490 --> 00:00:49,690
+One complaint
+
+56
+00:00:49,690 --> 00:00:50,970
+needs <font color="#FFD700"><b>two</b></font> <font color="#00FFFF"><b>hooks</b></font>
+
+57
+00:00:50,970 --> 00:00:51,850
+<font color="#FFD700"><b>Rule two</b></font>
+
+58
+00:00:51,850 --> 00:00:52,570
+<font color="#FFD700"><b>put</b></font> the <font color="#00FFFF"><b>hook</b></font>
+
+59
+00:00:52,570 --> 00:00:53,370
+where the <font color="#00FFFF"><b>trigger</b></font>
+
+60
+00:00:53,370 --> 00:00:54,090
+enters
+
+61
+00:00:54,090 --> 00:00:54,730
+not where the
+
+62
+00:00:54,730 --> 00:00:55,930
+behaviour shows
+
+63
+00:00:55,930 --> 00:00:56,810
+For a buzz
+
+64
+00:00:56,810 --> 00:00:57,290
+that's the
+
+65
+00:00:57,290 --> 00:00:58,370
+<font color="#00FFFF"><b>notification</b></font>
+
+66
+00:00:58,370 --> 00:00:59,170
+not the app
+
+67
+00:00:59,170 --> 00:01:00,130
+Each <font color="#00FFFF"><b>hook</b></font> needs
+
+68
+00:01:00,130 --> 00:01:01,490
+its own <font color="#00FFFF"><b>permission</b></font>
+
+69
+00:01:01,490 --> 00:01:02,530
+The app <font color="#00FFFF"><b>hook</b></font>
+
+70
+00:01:02,530 --> 00:01:03,890
+needs <font color="#00FFFF"><b>usage access</b></font>
+
+71
+00:01:03,890 --> 00:01:04,050
+the
+
+72
+00:01:04,050 --> 00:01:05,090
+<font color="#00FFFF"><b>notification hook</b></font>
+
+73
+00:01:05,090 --> 00:01:05,330
+needs
+
+74
+00:01:05,330 --> 00:01:06,050
+<font color="#00FFFF"><b>notification</b></font>
+
+75
+00:01:06,050 --> 00:01:06,720
+<font color="#00FFFF"><b>access</b></font>
+
+76
+00:01:06,720 --> 00:01:07,930
+The second person
+
+77
+00:01:08,150 --> 00:01:09,270
+<font color="#FF5252"><b>never</b></font> installed a
+
+78
+00:01:09,270 --> 00:01:10,550
+phone detox app
+
+79
+00:01:10,550 --> 00:01:11,350
+at all
+
+80
+00:01:11,350 --> 00:01:12,160
+He was <font color="#FF5252"><b>afraid</b></font>
+
+81
+00:01:12,160 --> 00:01:12,950
+his data would
+
+82
+00:01:12,950 --> 00:01:13,430
+<font color="#FF5252"><b>leak</b></font>
+
+83
+00:01:13,430 --> 00:01:14,310
+<font color="#FFD700"><b>Rule three</b></font>
+
+84
+00:01:14,310 --> 00:01:15,110
+<font color="#FFD700"><b>ask only</b></font> for
+
+85
+00:01:15,110 --> 00:01:15,990
+the <font color="#00FFFF"><b>permissions</b></font>
+
+86
+00:01:15,990 --> 00:01:17,170
+the moment needs
+
+87
+00:01:17,170 --> 00:01:18,120
+For a buzz
+
+88
+00:01:18,120 --> 00:01:18,440
+that's
+
+89
+00:01:18,440 --> 00:01:19,170
+<font color="#00FFFF"><b>notification</b></font>
+
+90
+00:01:19,170 --> 00:01:19,890
+<font color="#00FFFF"><b>access</b></font>
+
+91
+00:01:19,890 --> 00:01:20,520
+not the whole
+
+92
+00:01:20,520 --> 00:01:21,080
+history
+
+93
+00:01:21,080 --> 00:01:22,200
+Five conversations
+
+94
+00:01:22,200 --> 00:01:22,760
+is not a
+
+95
+00:01:22,760 --> 00:01:23,400
+market
+
+96
+00:01:23,400 --> 00:01:24,200
+but it split
+
+97
+00:01:24,200 --> 00:01:25,170
+one use case
+
+98
+00:01:25,170 --> 00:01:25,920
+into two
+
+99
+00:01:25,920 --> 00:01:26,260
+This
+
+100
+00:01:26,480 --> 00:01:27,200
+is a product
+
+101
+00:01:27,200 --> 00:01:27,920
+track and the
+
+102
+00:01:27,920 --> 00:01:28,560
+notes are in
+
+103
+00:01:28,560 --> 00:01:29,760
+the <font color="#FFD700"><b>open vault</b></font>

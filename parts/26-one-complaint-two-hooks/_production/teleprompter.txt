@@ -1,0 +1,27 @@
+How would you design an app that stops people opening their feed, if half of them never choose to?
+
+I asked five people what they keep doing and want to stop.
+Two of them end up on their phone.
+My plan was one screen at the moment the app opens.
+One gets bored ten minutes into a course and opens his feed, and the screen catches him.
+The other decided when his phone buzzed, so my screen is late.
+Rule one: write down the user's first action before you design the intercept.
+For boredom, that's opening the feed.
+
+Sort every trigger by where it starts.
+Boredom starts inside him, so the hook sits on the app opening.
+A buzz starts outside, so the hook catches the notification and holds it for later.
+One complaint needs two hooks.
+Rule two: put the hook where the trigger enters, not where the behaviour shows.
+For a buzz, that's the notification, not the app.
+
+Each hook needs its own permission.
+The app hook needs usage access.
+The notification hook needs notification access.
+The second person never installed a phone-detox app at all.
+He was afraid his data would leak.
+Rule three: ask only for the permission that moment needs.
+For a buzz, that's notification access, not the whole usage history.
+
+Five conversations is not a market, but it split one use case into two.
+This is the product track, and the notes are in the open vault.

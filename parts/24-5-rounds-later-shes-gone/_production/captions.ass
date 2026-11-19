@@ -1,0 +1,91 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins ExtraBold,116,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,7,3,5,30,30,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.16,0:00:01.12,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}Your {\c&HFFFF00&}AI{\c&HFFFFFF&} screened
+Dialogue: 0,0:00:01.12,0:00:02.48,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}500 {\c&HFFFF00&}resumes{\c&HFFFFFF&} in
+Dialogue: 0,0:00:02.48,0:00:03.12,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}a minute and
+Dialogue: 0,0:00:03.12,0:00:04.00,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}found your {\c&H00D7FF&}best{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.00,0:00:04.72,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&H00D7FF&}candidate{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.72,0:00:05.92,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}Five rounds later
+Dialogue: 0,0:00:05.92,0:00:06.56,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}she {\c&H5252FF&}joins{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.56,0:00:07.36,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&H5252FF&}someone else{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.36,0:00:08.08,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}You add {\c&HFFFF00&}AI{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.08,0:00:08.96,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}to your hiring
+Dialogue: 0,0:00:08.96,0:00:09.84,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&HFFFF00&}funnel{\c&HFFFFFF&} and it
+Dialogue: 0,0:00:09.84,0:00:10.96,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}puts one back-end
+Dialogue: 0,0:00:10.96,0:00:12.16,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}engineer at top
+Dialogue: 0,0:00:12.16,0:00:13.04,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}of the 500
+Dialogue: 0,0:00:13.04,0:00:13.84,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&HFFFF00&}resume{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.84,0:00:14.40,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}She still goes
+Dialogue: 0,0:00:14.40,0:00:15.36,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}through recruiter
+Dialogue: 0,0:00:15.36,0:00:16.32,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}two coding rounds
+Dialogue: 0,0:00:16.32,0:00:17.44,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}system design and
+Dialogue: 0,0:00:17.44,0:00:18.24,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}the manager
+Dialogue: 0,0:00:18.24,0:00:18.88,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}That takes three
+Dialogue: 0,0:00:18.88,0:00:19.28,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}weeks
+Dialogue: 0,0:00:19.28,0:00:19.84,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}and in week
+Dialogue: 0,0:00:19.84,0:00:20.16,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}two
+Dialogue: 0,0:00:20.16,0:00:21.04,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}she {\c&H5252FF&}signs another{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.04,0:00:21.60,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&H5252FF&}offer{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.60,0:00:22.56,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}Nobody chose five
+Dialogue: 0,0:00:22.56,0:00:23.12,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}rounds because
+Dialogue: 0,0:00:23.12,0:00:24.16,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}five is good
+Dialogue: 0,0:00:24.16,0:00:24.88,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}You chose them
+Dialogue: 0,0:00:24.88,0:00:25.28,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}because you
+Dialogue: 0,0:00:25.28,0:00:26.24,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}couldn't tell who
+Dialogue: 0,0:00:26.24,0:00:26.96,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}would do well
+Dialogue: 0,0:00:26.96,0:00:27.60,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}So you test
+Dialogue: 0,0:00:27.60,0:00:28.24,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}everyone
+Dialogue: 0,0:00:28.24,0:00:29.04,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}Now the committee
+Dialogue: 0,0:00:29.04,0:00:29.92,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}expects a score
+Dialogue: 0,0:00:29.92,0:00:30.96,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}from each round
+Dialogue: 0,0:00:30.96,0:00:31.68,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}and the design
+Dialogue: 0,0:00:31.68,0:00:32.48,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}round sets her
+Dialogue: 0,0:00:32.48,0:00:33.20,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}level and her
+Dialogue: 0,0:00:33.20,0:00:33.68,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}pay
+Dialogue: 0,0:00:33.68,0:00:34.48,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}A better {\c&HFFFF00&}model{\c&HFFFFFF&}
+Dialogue: 0,0:00:34.48,0:00:35.20,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}would give you
+Dialogue: 0,0:00:35.20,0:00:36.08,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}the same five
+Dialogue: 0,0:00:36.08,0:00:36.56,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}rounds
+Dialogue: 0,0:00:36.56,0:00:37.04,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}So a better
+Dialogue: 0,0:00:37.04,0:00:38.24,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&HFFFF00&}screening model{\c&HFFFFFF&} is
+Dialogue: 0,0:00:38.24,0:00:39.36,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}the {\c&H5252FF&}wrong feature{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.36,0:00:39.84,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}You build a
+Dialogue: 0,0:00:39.84,0:00:40.88,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&HFFFF00&}loop{\c&HFFFFFF&} that changes
+Dialogue: 0,0:00:40.88,0:00:41.76,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}per candidate
+Dialogue: 0,0:00:41.76,0:00:42.16,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}where a
+Dialogue: 0,0:00:42.16,0:00:43.52,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&HFFFF00&}strong signal{\c&HFFFFFF&} goes
+Dialogue: 0,0:00:43.52,0:00:44.64,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}straight to system
+Dialogue: 0,0:00:44.64,0:00:45.44,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}design and the
+Dialogue: 0,0:00:45.44,0:00:46.08,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}manager
+Dialogue: 0,0:00:46.08,0:00:46.88,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}Now the committee
+Dialogue: 0,0:00:46.88,0:00:48.08,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}has {\c&H5252FF&}fewer scores{\c&HFFFFFF&}
+Dialogue: 0,0:00:48.08,0:00:48.64,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}and every
+Dialogue: 0,0:00:48.64,0:00:49.60,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}candidate no
+Dialogue: 0,0:00:49.60,0:00:50.40,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}longer gets the
+Dialogue: 0,0:00:50.40,0:00:51.20,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}same process
+Dialogue: 0,0:00:51.20,0:00:51.92,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}Someone has to
+Dialogue: 0,0:00:51.92,0:00:52.80,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&H00D7FF&}accept{\c&HFFFFFF&} that and
+Dialogue: 0,0:00:52.80,0:00:53.20,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}it is your
+Dialogue: 0,0:00:53.20,0:00:54.24,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&H00D7FF&}head of hiring{\c&HFFFFFF&}
+Dialogue: 0,0:00:54.24,0:00:55.12,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}not your {\c&HFFFF00&}model{\c&HFFFFFF&}
+Dialogue: 0,0:00:55.12,0:00:55.60,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}team
+Dialogue: 0,0:00:55.60,0:00:56.24,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}Before you add
+Dialogue: 0,0:00:56.24,0:00:56.88,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&HFFFF00&}AI{\c&HFFFFFF&} to a
+Dialogue: 0,0:00:56.88,0:00:57.52,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}product
+Dialogue: 0,0:00:57.52,0:00:58.64,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}{\c&H00D7FF&}ask{\c&HFFFFFF&} which steps
+Dialogue: 0,0:00:58.64,0:01:00.00,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}make everyone {\c&H5252FF&}wait{\c&HFFFFFF&}
+Dialogue: 0,0:01:00.00,0:01:00.56,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}Next on the
+Dialogue: 0,0:01:00.56,0:01:01.44,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}product track
+Dialogue: 0,0:01:01.44,0:01:02.40,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}who {\c&H5252FF&}loses power{\c&HFFFFFF&}
+Dialogue: 0,0:01:02.40,0:01:03.28,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}when those rounds
+Dialogue: 0,0:01:03.28,0:01:03.92,Cap,,0,0,0,,{\pos(540,1420)\fad(40,0)\t(0,90,\fscx108\fscy108)\t(90,170,\fscx100\fscy100)}go??
