@@ -7,8 +7,8 @@
     "latency",
     "inference"
   ],
-  "published": null,
-  "reel_url": null,
+  "published": "2026-12-13",
+  "reel_url": "https://www.instagram.com/reel/Dg5EkfARjQL/",
   "question": "Why did the AI on my phone answer slower than the one across the internet?",
   "problem": "I sent the same 12 messages to a small model on my phone and a bigger one on a server, over mobile data. The phone took about 6 seconds and the server 4.5, and half of the server's wait was work nobody could hear.",
   "points_heading": "What to check in yours",

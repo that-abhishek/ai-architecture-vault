@@ -2,7 +2,7 @@
 
 # Part 29 · The Closer One Was Slower.
 
-**Engineering**
+**Engineering** · [Watch the reel](https://www.instagram.com/reel/Dg5EkfARjQL/) · Published 13 Dec 2026
 
 > Why did the AI on my phone answer slower than the one across the internet?
 
