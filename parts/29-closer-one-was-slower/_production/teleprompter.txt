@@ -1,0 +1,31 @@
+I ran the same voice AI on my phone and across the internet.
+The one across the internet answered first.
+The closer one was slower.
+
+You press a button in your pocket and say what's wrong.
+A model writes the answer, and you hear it.
+I sent twelve messages to a small model on the phone and a bigger one on a server, over mobile data.
+The phone took about six seconds, the server four and a half.
+The phone had no internet to cross, and it still lost.
+So it wasn't the distance.
+The phone spent all six seconds on the model.
+
+My test timed the whole answer.
+But you don't wait for the whole answer.
+You wait for the first sentence.
+And before that sentence, my AI was doing paperwork.
+It sorted your message into a label for my code.
+That was half the wait, and in your ear it was silence.
+Everything a model does before its first sentence to you is silence.
+
+So now it's one call.
+The label is one short line, and then it talks.
+You hear the first sentence while it's still writing the second.
+If the signal drops before that first line, the slow model on the phone takes over.
+But once the first answer has started, the phone keeps quiet.
+Otherwise you'd have two AIs talking over each other in your ear.
+
+If your AI feels slow, look at what it does before its first word.
+Mine is still slower than I want.
+The timings are in the open vault.
+Next: the smaller model that broke my safety rules.

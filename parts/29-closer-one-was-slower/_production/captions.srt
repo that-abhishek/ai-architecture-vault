@@ -1,0 +1,212 @@
+1
+00:00:00,000 --> 00:00:01,740
+I ran the same voice AI
+
+2
+00:00:01,740 --> 00:00:03,960
+on my phone
+and across the internet
+
+3
+00:00:03,960 --> 00:00:05,040
+The one across the internet
+
+4
+00:00:05,040 --> 00:00:06,360
+answered first
+
+5
+00:00:06,360 --> 00:00:08,280
+The closer one was
+slower
+
+6
+00:00:08,280 --> 00:00:09,900
+You press a button
+in your pocket
+
+7
+00:00:09,900 --> 00:00:11,640
+and say what's wrong
+
+8
+00:00:11,640 --> 00:00:13,800
+A model writes the answer
+and you hear it
+
+9
+00:00:13,800 --> 00:00:15,060
+I sent twelve messages
+
+10
+00:00:15,060 --> 00:00:16,680
+to a small model
+on the phone
+
+11
+00:00:16,680 --> 00:00:18,720
+and a bigger one
+on the server
+
+12
+00:00:18,720 --> 00:00:20,220
+over mobile data
+
+13
+00:00:20,220 --> 00:00:21,840
+The phone took
+about six seconds
+
+14
+00:00:21,840 --> 00:00:24,060
+and the server
+four and a half
+
+15
+00:00:24,060 --> 00:00:25,920
+The phone had
+no internet to cross
+
+16
+00:00:25,920 --> 00:00:27,420
+and it
+still lost
+
+17
+00:00:27,420 --> 00:00:29,340
+So it wasn't the distance
+
+18
+00:00:29,340 --> 00:00:32,340
+The phone spent
+all six seconds on the model
+
+19
+00:00:32,340 --> 00:00:34,680
+My test timed
+the whole answer
+
+20
+00:00:34,680 --> 00:00:36,660
+but you don't wait
+for the whole answer
+
+21
+00:00:36,660 --> 00:00:38,880
+You wait for the
+first sentence
+
+22
+00:00:38,880 --> 00:00:40,380
+And before that sentence
+
+23
+00:00:40,380 --> 00:00:42,720
+my AI was doing paperwork
+
+24
+00:00:42,720 --> 00:00:46,320
+It sorted your messages
+into a label for my code
+
+25
+00:00:46,320 --> 00:00:48,120
+That was half the wait
+
+26
+00:00:48,120 --> 00:00:50,640
+and in your ear, it was
+silence
+
+27
+00:00:50,640 --> 00:00:51,840
+Everything a model does
+
+28
+00:00:51,840 --> 00:00:54,990
+before its first sentence to you is silence
+
+29
+00:00:56,880 --> 00:00:58,500
+So now it's one call
+
+30
+00:00:58,500 --> 00:01:00,300
+The label is
+one short line
+
+31
+00:01:00,300 --> 00:01:01,620
+and then
+it talks
+
+32
+00:01:01,620 --> 00:01:03,120
+You hear the first sentence
+
+33
+00:01:03,120 --> 00:01:05,400
+while it's still
+writing the second
+
+34
+00:01:05,400 --> 00:01:07,620
+If the signal drops
+before that first line
+
+35
+00:01:07,620 --> 00:01:09,780
+the slow model
+on the phone takes over
+
+36
+00:01:09,780 --> 00:01:12,660
+but once the first answer
+has started
+
+37
+00:01:12,660 --> 00:01:14,040
+the phone keeps quiet
+
+38
+00:01:14,040 --> 00:01:15,900
+Otherwise
+you'd have two AIs
+
+39
+00:01:15,900 --> 00:01:18,000
+talking over
+each other
+in your ear
+
+40
+00:01:18,000 --> 00:01:19,620
+If your AI feels slow
+
+41
+00:01:19,620 --> 00:01:20,760
+look at what it does
+
+42
+00:01:20,760 --> 00:01:22,320
+before its
+first word
+
+43
+00:01:22,320 --> 00:01:24,600
+Mine is still slower
+than I want
+
+44
+00:01:24,600 --> 00:01:26,340
+The timings are
+in the open vault
+
+45
+00:01:26,340 --> 00:01:27,720
+Next, the smaller model
+
+46
+00:01:27,720 --> 00:01:29,780
+that broke my
+safety rules

@@ -14,6 +14,7 @@ Newest first.
 
 | Part | Reel | The question | Topics | Track | Code |
 |---|---|---|---|---|---|
+| 29 | [The Closer One Was Slower.](parts/29-closer-one-was-slower/) | Why did the AI on my phone answer slower than the one across the internet? | `latency` `inference` | Engineering | ✓ |
 | 26 | [One Complaint. Two Hooks.](parts/26-one-complaint-two-hooks/) | How would you design an app that stops people opening their feed, if half of them never choose to? | `product` `user research` | AI Product | ✓ |
 | 25 | [Launched Worse. Now Better.](parts/25-launched-worse-now-better/) | Why does the AI that launched worse end up better than the one that waited? | `product` `adoption` | AI Product |  |
 | 24 | [5 Rounds Later. She's Gone.](parts/24-5-rounds-later-shes-gone/) | Why doesn't better AI screening stop you losing your best candidate? | `product` `adoption` | AI Product |  |

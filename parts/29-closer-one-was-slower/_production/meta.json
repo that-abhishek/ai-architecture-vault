@@ -1,0 +1,58 @@
+{
+  "part": 29,
+  "name": "The Closer One Was Slower.",
+  "slug": "29-closer-one-was-slower",
+  "track": "engineering",
+  "topics": [
+    "latency",
+    "inference"
+  ],
+  "published": null,
+  "reel_url": null,
+  "question": "Why did the AI on my phone answer slower than the one across the internet?",
+  "problem": "I sent the same 12 messages to a small model on my phone and a bigger one on a server, over mobile data. The phone took about 6 seconds and the server 4.5, and half of the server's wait was work nobody could hear.",
+  "points_heading": "What to check in yours",
+  "points": [
+    "Time the wait to the first sentence, not the whole answer. In a voice app, everything before it is silence.",
+    "Find the work your model does before that sentence. Here it was sorting the message into a label: 2.2 of the server's 4.5 seconds.",
+    "Let a backup model take over only before the first line arrives. After it, you'd hear two AIs at once."
+  ],
+  "code": {
+    "file": "experiment/summarise.py",
+    "run": "python3 experiment/summarise.py",
+    "what": "Reads my 36 timings (experiment/timings.csv) and prints the median time each model took to sort a message and to reply. No message text is included."
+  },
+  "stands_on": null,
+  "title": "My Phone's AI Was Slower Than the Cloud — First Sentence Latency in Voice AI #shorts",
+  "badge": "ENGINEERING",
+  "cover_title": "THE CLOSER ONE WAS SLOWER.",
+  "end_card": null,
+  "caption": "ENGINEERING · I ran the same voice AI on my phone and across the internet. The closer one was slower.\n\nSame 12 messages. A small model on the phone took about 6 seconds. A bigger one on a server, over mobile data, took 4.5.\n\nSo it wasn't the distance. And I was timing the wrong thing.\n\nYou don't wait for the whole answer. You wait for its first sentence. Before that sentence, my AI was sorting the message into a label for my code. That was half the wait, and in your ear it was silence.\n\nNow it's one call: a short label, then it talks. If the signal drops before the first line, the phone takes over. After that, the phone keeps quiet, or you'd hear two AIs at once.\n\nOne honest limit: this was one mobile connection. On a weak signal, the phone could still win.\n\nI hit this while building @wishfulai.app. The timings are in the open vault, link in bio.\n\nSave this for your next latency review. Send it to someone whose AI feels slow.\n\nWhat does yours do before its first word? 👇\n\n#aiengineering #llm #llmlatency #voiceai #ondeviceai #aiagents #systemdesign #backendengineering #genai #buildinpublic",
+  "keywords": [
+    "voice ai latency",
+    "on-device llm vs cloud",
+    "time to first token",
+    "time to first sentence",
+    "llm streaming",
+    "llm latency",
+    "ai fallback model",
+    "voice agent architecture",
+    "ai agent system design"
+  ],
+  "experiment": {
+    "id": null,
+    "variable": null,
+    "hypothesis": null,
+    "metric": null,
+    "baseline": null,
+    "win": null,
+    "result": null,
+    "decision": null,
+    "notes": "No numbered rules in the reel: one aha and one takeaway. House techno that cuts to 2.2 s of silence at the aha."
+  },
+  "vault_artifact": "experiment/summarise.py",
+  "sources": "Own run, 2 Dec 2026: 12 messages per model, timings in experiment/timings.csv.",
+  "runtime": "1:30",
+  "alt_text": "Talking-head explainer with a chalk board: twelve messages took a small model on a phone about 6 seconds and a bigger model on a server 4.5. Half of the server's wait was sorting the message into a label, which is silence in the listener's ear. The fix is one call that sends a short label and then talks, with the phone taking over only if the signal drops before the first line.",
+  "production_notes": "Best lines from three home takes, stumbles and pauses cut to 90 s. Board, captions, effects and music are drawn and synthesised in code. The canvas is built from four moments of the reel's board."
+}
